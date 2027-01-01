@@ -1,0 +1,31 @@
+<aside id="updateBanner" role="status" hidden>
+ <b id="offerTitle"></b><button id="reviewUpdate">Änderungen ansehen</button><button id="laterUpdate">Später</button>
+</aside>
+<dialog id="updates" class="pop" aria-labelledby="updateHeading">
+ <div class="poptop"><h2 id="updateHeading">Version und Updates</h2><button data-close aria-label="Schließen">✕</button></div>
+ <div class="forgeIntro">
+  <img id="forgeLogo" src="/logo.png" alt="FX Post Forge">
+  <div><strong id="localVersion"></strong><small>Windows x64 · Portable Ausgabe</small>
+   <button id="checkUpdates" class="bordered">Jetzt nach Updates suchen</button>
+  </div>
+ </div>
+ <div id="updateStatusLine" role="status"></div>
+ <section id="newRelease" hidden>
+  <b id="releaseHeading"></b><p id="releaseNotes"></p>
+  <button class="primary" id="installUpdate">Herunterladen und neu starten</button>
+ </section>
+ <label class="toggle"><input id="autoUpdates" type="checkbox">Beim Start nach Updates suchen</label>
+ <p class="hint" id="updateSource"></p>
+ <h3>Versionsverlauf</h3>
+ <div id="updateHistory">
+  <p><b>1.8</b><span>Galerie, Editor, Entwürfe und Exportarchiv in der Hauptnavigation. Senkrechte Werkzeugleiste und getrennt einklappbare Bereiche für Optionen und Posting-Text.</span></p>
+  <p><b>1.7</b><span>Neuer Name, Logo und App-Icon. Updateprüfung, Installationshinweis und Versionsverlauf.</span></p>
+  <p><b>1.6</b><span>Gemeinsame Formatleiste für Stil, Schrift, Farben und Bild.</span></p>
+  <p><b>1.5</b><span>Blanko mit Originalgröße, Bildausschnitt und Formathilfe.</span></p>
+  <p><b>1.4</b><span>Eigene Plakatvorlagen, Kopf- und Fußbereiche.</span></p>
+  <p><b>1.3</b><span>Gespeicherte Entwürfe und Exportarchiv.</span></p>
+  <p><b>1.2</b><span>Überarbeiteter Plakateditor.</span></p>
+  <p><b>1.1</b><span>Themen anlegen, umbenennen und verwalten.</span></p>
+  <p><b>1.0</b><span>Erste portable Ausgabe des Social-Media-Katalogs.</span></p>
+ </div>
+</dialog>

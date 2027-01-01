@@ -1,0 +1,28 @@
+<dialog class="pop" id="destinations" aria-labelledby="destTitle">
+ <div class="poptop"><h2 id="destTitle">Plattformen wählen</h2><button data-close aria-label="Schließen">✕</button></div>
+ <div class="subjectLine"><img id="destImage" alt=""><div><strong id="destName"></strong><span id="destHistory"></span></div></div>
+ <div id="savedList"></div>
+ <div class="section"><span id="destLabel">Wo möchtest du posten?</span><button id="clearTargets">Auswahl aufheben</button></div>
+ <div id="targetRows"></div><div class="hint" id="sizeHelp" aria-live="polite"></div>
+ <div id="prepare">
+  <p class="hint">Wähle eine oder mehrere Plattformen. Die Formate kannst du auch später ändern.</p>
+  <button class="primary" id="startEditing">Im Editor öffnen</button>
+ </div>
+ <div id="deliver" hidden>
+  <div class="nameRow"><label>Dateiname<input id="fileStem" maxlength="52" spellcheck="false"></label><label class="toggle"><input id="addDate" type="checkbox">Datum voranstellen</label></div>
+  <label class="toggle" id="sameDesignLine"><input type="checkbox" id="sameDesign">Aktuelle Gestaltung für alle Größen anpassen</label>
+  <div id="filePreview"></div>
+  <p class="hint" id="exportHint"></p>
+  <label class="toggle" id="repeatRow" hidden><input type="checkbox" id="repeatOK">Bereits exportierte Ziele erneut speichern</label>
+  <output id="exportProgress" role="status"></output>
+  <button id="runExport" class="primary">PNGs exportieren</button>
+ </div>
+</dialog>
+<dialog class="pop" id="archive" aria-labelledby="archiveTitle">
+ <div class="poptop"><h2 id="archiveTitle">Exportarchiv</h2><button data-close aria-label="Schließen">✕</button></div>
+ <div class="archiveFilters"><input type="search" id="archiveQuery" placeholder="Motiv oder Dateiname suchen" aria-label="Motiv oder Dateiname"><select id="archivePlatform" aria-label="Plattform"></select><select id="archiveStatus" aria-label="Verwendung"><option value="">Alle Exporte</option><option value="posted">Gepostet</option><option value="open">Noch offen</option></select></div>
+ <p class="hint" id="archiveCount"></p>
+ <div id="archiveRows"></div>
+ <p class="hint">„Gepostet“ ist deine persönliche Markierung. Die App veröffentlicht nichts. Erfasst werden PNG-Exporte ab Version 1.3.</p>
+</dialog>
+<dialog id="archPhoto" aria-label="Exportvorschau"><button aria-label="Vorschau schließen">✕</button><img id="archImage" alt=""><p id="archName"></p></dialog>

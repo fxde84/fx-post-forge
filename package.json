@@ -1,0 +1,11 @@
+{
+  "name": "fx-post-forge",
+  "private": true,
+  "description": "Offline UI checks for FX Post Forge on Windows",
+  "scripts": {
+    "test:browser": "node tests/ansicht.cjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1"
+  }
+}

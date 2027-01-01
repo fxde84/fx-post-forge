@@ -1,0 +1,69 @@
+<header class="mast">
+<button id="brand" title="Galerie zurücksetzen"><img width="40" height="40" src="/icon.png" alt="">FX Post Forge</button>
+<nav id="mainNav" aria-label="Hauptnavigation">
+<button id="gogallery"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg><span>Galerie</span></button>
+<button id="goeditor"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M13 4H5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2v-7M10 15l4-1 8-8-4-4-8 8zM16 4l4 4"/></svg><span>Editor</span></button>
+<button id="godrafts"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5zM14 3v6h5M9 13h6M9 17h4"/></svg><span>Entwürfe</span></button>
+<button id="goarchive" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h18v5H3zM5 9v11h14V9M10 13h4"/></svg><span>Exportarchiv</span></button>
+</nav>
+<div id="userArea">
+<button id="versionShortcut" title="Version und Updates" aria-haspopup="dialog"><span id="versionNumber">Updates</span></button>
+<button id="gosettings" title="Einstellungen" aria-label="Einstellungen" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 5l1-3h4l1 3 2 1 3-.4 2 3.5-2.2 2v2l2.2 2-2 3.5-3-.5-2 1-1 3h-4l-1-3-2-1-3 .5-2-3.5 2-2v-2l-2-2 2-3.5 3 .4z M15.5 12a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0"/></svg></button>
+<button id="profile" title="Profil einrichten" aria-haspopup="dialog"><b id="avatar" aria-hidden="true"></b><span id="identity">Profil einrichten</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button>
+</div></header>
+<dialog id="optionsBox" class="pop" aria-labelledby="optionsTitle">
+<div class="poptop"><h2 id="optionsTitle">Einstellungen</h2><button data-close aria-label="Schließen">✕</button></div>
+<button id="paths"><svg viewBox="0 0 24 24"><path d="M2 5h8l2 3h10v12H2zM2 11h20"/></svg>Speicherorte</button>
+<button id="pack"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>ZIP exportieren</button>
+<button id="versions" aria-haspopup="dialog" title="Version und Updates"><span>Version und Updates</span><span id="settingsVersion"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2 6M20 5v6h-6"/></svg></button>
+</dialog>
+<dialog id="prefs" class="pop">
+<form id="settings"><div class="poptop"><h2>Dein Profil</h2><button type="button" data-close>✕</button></div>
+<label>Nickname auf dem Plakat<input id="nickname" maxlength="24" placeholder="z. B. Mira"></label>
+<label>Twitch-Kanal<input id="twitch" maxlength="75" placeholder="Kanalname oder Twitch-Link" autocapitalize="off" spellcheck="false"></label>
+<p class="hint" id="urlHint">Optional. Die App ergänzt den Link im Post und Kurztext.</p>
+<h3>Oberflächenfarbe</h3><div id="swatches"></div>
+<label class="toggle"><input id="examples" type="checkbox">Beispielmotive anzeigen</label>
+<p class="hint">Ausgeblendete Beispiele bleiben beim ZIP-Export außen vor. Deine Profileinstellungen werden nie mit exportiert.</p>
+<button class="primary">Profil speichern</button>
+</form></dialog>
+<dialog id="storage" class="pop">
+<div class="poptop"><h2>Speicherorte</h2><button data-close>✕</button></div>
+<h3>Bibliothek</h3><output id="rootPath"></output>
+<p class="hint">Im gewählten Ordner öffnet die App „Katalogdaten“ oder legt dort eine neue Bibliothek an. Die bisherige bleibt erhalten. Für einen Umzug mit Plakatentwürfen und Archiv den gesamten Ordner Katalogdaten kopieren.</p>
+<div class="actions"><button id="storagePick">Bibliothek wechseln</button><button id="defaultStorage">Neben der App</button></div>
+<h3>Exporte</h3><output id="outPath"></output><p class="hint">Hier landen PNGs, Textdateien und ZIP-Pakete. Vorhandene Dateien bleiben erhalten.</p>
+<div class="actions"><button id="output">Ordner wählen</button><button id="defaultOutput">Standardordner</button></div>
+</dialog>
+<dialog id="topics" class="pop">
+<div class="poptop"><h2>Themen verwalten</h2><button data-close aria-label="Schließen">✕</button></div>
+<form class="topicRow" id="createTopic"><input id="topicName" maxlength="80" placeholder="Neues Thema, z. B. Reisen" aria-label="Neuer Themenname" required><button class="primary">+ Thema anlegen</button></form>
+<div id="topicGrid">
+<div id="topicList" role="group" aria-label="Themen"></div>
+<section id="topicDetail">
+<form class="topicRow" id="renameTopic"><input id="renameName" maxlength="80" aria-label="Themenname ändern" required><button class="bordered">Umbenennen</button></form>
+<div class="poptop"><h3 id="memberCount"></h3><button class="under" id="selectAll">Alle wählen</button></div>
+<div id="members"></div>
+<p id="topicInfo" class="hint"></p>
+<div id="moveRow" class="topicRow"><select id="moveTo" aria-label="Zielthema"></select><button class="bordered" id="moveItems">Verschieben</button></div>
+<div class="topicFoot"><button class="under" id="deleteTopic">Thema löschen</button><button id="showTopic" class="primary">Thema öffnen</button></div>
+</section></div>
+<p class="hint" id="noTopics">Lege oben dein erstes Thema an. Du kannst Themen auch direkt beim Import erstellen.</p>
+</dialog>
+<dialog id="load" class="pop">
+<div class="poptop"><h2>Motive importieren</h2><button data-close>✕</button></div>
+<label id="targetLabel" for="category">Ziel für neue Motive</label>
+<div class="topicRow"><select id="category"></select>
+<input id="newCategory" hidden aria-label="Neues Thema beim Import" placeholder="Name des neuen Themas" maxlength="80">
+<button class="bordered" id="addDuringImport">+ Neues Thema</button></div>
+<p class="hint" id="destinationHint"></p>
+<h3>Quelle</h3>
+<p class="hint">Die App ordnet die Texte aus Texte.json über den Bildnamen zu. Ohne Textdatei erhält jedes Bild drei allgemeine Vorlagen.</p>
+<div class="actions"><button id="zip">ZIP oder Bild auswählen</button><button id="folder">Ordner auswählen</button></div>
+<div id="review" hidden>
+<h3 id="match"></h3><div id="matches"></div>
+<label class="toggle" id="updateLine" hidden><input id="updateTexts" type="checkbox">Vorlagen und Bildbeschreibung bei markierten Motiven ersetzen und diese einblenden</label>
+<p id="existingHint" class="hint">Bereits vorhandene Motive behalten ihr Thema. Du kannst sie unter „Themen verwalten“ verschieben.</p>
+<button id="commit" class="primary">Motive übernehmen</button></div>
+</dialog>
+<div id="toast" role="status" hidden></div>

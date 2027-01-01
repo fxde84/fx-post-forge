@@ -1,0 +1,26 @@
+.forgeName,#versions,#updateBanner,.forgeIntro{display:flex;align-items:center;gap:14px}
+#versions{font:600 13px 'Segoe UI',sans-serif;color:var(--sub);padding:5px 9px;border:1px solid var(--stroke);border-radius:8px;gap:7px;white-space:nowrap}
+#versions svg{width:15px;height:15px}
+#versions:hover,#versions.available,#checkUpdates:hover{color:var(--hot);border-color:var(--hot)}
+#versions.available:before{content:"";background:var(--hot);width:7px;height:7px;border-radius:50%}
+#updateBanner{margin:18px var(--pad) 0;background:var(--panel);padding:13px 18px;border-radius:12px;border-left:4px solid var(--hot)}
+#reviewUpdate{margin-left:auto;color:var(--hot);font-weight:600}
+#laterUpdate{color:var(--sub)}
+#updates{width:min(590px,94vw);max-height:92dvh}
+.forgeIntro{gap:20px}
+#forgeLogo{width:32%;border-radius:12px}
+.forgeIntro strong{font-size:20px}
+.forgeIntro small{display:block;color:var(--sub);margin:2px 0 12px}
+#checkUpdates{padding:8px 13px;font-size:14px;border:1px solid var(--stroke);border-radius:8px}
+#updateStatusLine{font-size:14px;margin-top:16px;color:var(--hot)}
+#newRelease{background:var(--paper);border-radius:12px;padding:15px;margin-top:12px}
+#releaseNotes{white-space:pre-line;overflow-wrap:anywhere;max-height:20vh;overflow:auto;margin:8px 0;font-size:14px}
+#newRelease .primary{margin-top:10px}
+#updates .toggle{cursor:pointer;font-weight:600}
+#updates .hint{font-size:13px;margin-left:28px;overflow-wrap:anywhere}
+#updateHistory p{display:flex;gap:16px;margin:0;padding:9px 0;border-top:1px solid var(--stroke);font-size:14px;color:var(--sub)}
+#updateHistory b{color:var(--ink)}
+#updateHistory p:first-child b{color:var(--hot)}
+@media(max-width:980px){.forgeName{gap:7px}#versions{padding:5px 6px;font-size:12px}#brand{gap:7px}.commands{gap:6px}#identity{max-width:85px}#views button{width:28px}}
+@media(max-width:870px){.commands #import{padding-inline:10px}#profile{padding-inline:6px}#versions svg{display:none}}
+#updates button:disabled{opacity:.55;cursor:default}

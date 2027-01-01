@@ -1,0 +1,19 @@
+<main id="gallery" aria-labelledby="galleryTitle">
+<div id="libraryBar"><div><h1 id="galleryTitle">Meine Motive</h1><p id="summary"></p></div><div class="actions">
+<button id="manage"><svg viewBox="0 0 24 24"><path d="M3 4h9l10 10-8 8L3 11Z"/><circle cx="8" cy="8" r="1.5"/></svg>Themen verwalten</button>
+<button id="import" class="primary"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg>Motive importieren</button>
+</div></div>
+<div id="searchRow">
+<label id="quickSearch"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M18 10a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input id="query" type="search" placeholder="Motive und Texte suchen" aria-label="Motive und Texte suchen"></label>
+<button id="searchToggle" aria-controls="searchMenu" aria-expanded="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h6m4 0h8M3 17h10m4 0h4M9 5h4v4H9zM13 15h4v4h-4z"/></svg>Filter</button>
+<div id="views" role="group" aria-label="Ansicht"></div></div>
+<div id="workspace">
+<nav id="games" aria-label="Thema wählen"><div class="over">Themen</div><div id="gameList"></div></nav>
+<section id="collection">
+<div id="searchMenu" hidden>
+<select id="platform" aria-label="Plattform"></select><select id="type" aria-label="Format"></select><select id="state" aria-label="Status"></select><select id="sort" aria-label="Sortierung"></select>
+<button id="reset">Zurücksetzen</button><button id="downloadtext">Alle Texte ↓</button></div>
+<div class="rowtitle"><h1 id="gameName">Alle Bilder</h1><span id="counts"></span></div>
+<div id="cinema" hidden><button id="hero"></button><button id="heroPrev" aria-label="Zurück">‹</button><button id="heroNext" aria-label="Weiter">›</button><button id="make" class="primary">Plakat gestalten ↗</button></div>
+<div id="grid"></div><p id="empty" hidden>Keine Bilder für diese Auswahl. <button id="clear">Alle zeigen</button></p>
+</section></div></main>

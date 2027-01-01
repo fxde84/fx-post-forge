@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.txt text eol=crlf
+*.ttf binary
+*.png binary
+*.ico binary
+*.jpg binary
+assets/fonts/*-OFL.txt -text
+assets/fonts/*-OFL.txt -whitespace

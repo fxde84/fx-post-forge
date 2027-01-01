@@ -1,0 +1,386 @@
+FX POST FORGE  ·  1.8.0.0  ·  WINDOWS x64
+
+1. START
+
+Die Programm-ZIP vollständig in einen beschreibbaren Ordner entpacken.
+FXPostForge.exe per Doppelklick starten. Die drei DLLs und den
+Ordner Lizenzen zusammen mit der EXE aufbewahren. Keine Installation der
+App, kein Login und keine Verbindung zu Twitch erforderlich.
+
+WECHSEL VON FX POST FORGE 1.7 ODER DEM SOCIAL-MEDIA-KATALOG 1.0 BIS 1.6
+Beide Programme schließen. Den bisherigen Ordner und ggf. die externe
+Bibliothek sichern. Aus der leeren ZIP die Programmdateien einschließlich
+DLLs, Lizenzen und Anleitung in den bisherigen Programmordner kopieren.
+Katalogdaten, Speicherort.txt, Updatepruefung.txt und Beispielpaket.zip
+unverändert lassen.
+Ab jetzt FXPostForge.exe öffnen und ggf. die Verknüpfung anpassen.
+Alte Kategorien erscheinen automatisch als Themen.
+Der Standardbuild nutzt eine andere Retro-Schrift und neue Zierelemente.
+Prüfe bei älteren Entwürfen die Aufschrift vor dem Export.
+
+ORIENTIERUNG IM HAUPTFENSTER
+
+• In der Galerie kannst du sofort suchen. „Filter“ öffnet weitere Kriterien,
+  die Sortierung und „Alle Texte“. Das Logo setzt die Galerie zurück.
+• Klicke auf ein Motiv, um Plattformen und Formate zu wählen. „Editor“
+  bringt dich zurück zur letzten Bearbeitung. Ohne vorherige Auswahl
+  öffnet sich ein Motiv aus der Galerie, bei leerer Bibliothek der Import.
+• „Entwürfe“ zeigt Motive mit gespeicherten Plakatentwürfen. In „Galerie“
+  siehst du wieder alle Motive. Das Exportarchiv öffnet sich als Dialog.
+• Ganz links wählst du Stil, Schrift, Farben oder Bild. Der Pfeil unten
+  klappt die Werkzeugoptionen ein. Ein Werkzeugklick öffnet sie wieder.
+• Das Spaltensymbol rechts über dem Plakat schaltet den Posting-Text und
+  den Entwurfsstatus unabhängig davon ein oder aus. Bei schmalen Fenstern
+  liegt die Textspalte über der Arbeitsfläche. Der Pfeil schließt sie.
+• Esc schließt zuerst einen offenen Dialog oder die eingeblendete schmale
+  Textspalte, dann hebt es die Ebenenauswahl auf. Ohne Auswahl führt Esc
+  aus dem Editor zurück zur Galerie oder zu den gefilterten Entwürfen.
+• Beim Wechsel zwischen Galerie, Editor und Entwürfen bleiben Änderungen
+  während der Sitzung erhalten. Speichere Plakatentwürfe und Posting-Texte
+  vor dem Beenden oder einem Bibliothekswechsel jeweils separat. Beim
+  normalen Schließen fragt die App nach, falls Änderungen offen sind.
+
+VERSION UND UPDATES
+Über das Zahnrad oben rechts „Version und Updates“ wählen. In breiten
+Fenstern kannst du auch direkt auf die Versionsnummer klicken. Dort findest du
+den Versionsverlauf, die manuelle Suche und die abschaltbare Startprüfung.
+Updatepruefung.txt neben der EXE merkt die Einstellung für diese Kopie.
+Lokale Ausgaben ohne Updatequelle zeigen das an und verbinden sich nicht.
+Bei eingerichteter Quelle prüft die App beim Start im Hintergrund die
+stabile Version auf GitHub. Dabei erhält GitHub Verbindungsdaten wie die
+IP-Adresse. Motive, Profil und Texte werden nicht übertragen. Ohne Internet
+kannst du weiterarbeiten und die Prüfung später wiederholen.
+
+Bei einem Hinweis kannst du die Änderungen lesen oder „Später“ wählen.
+Vor dem Neustart alle Entwürfe und Posting-Texte speichern. Erst nach
+Bestätigung lädt die App das Paket herunter. Sie prüft die signierten
+Versionsangaben und die Prüfsumme, ersetzt nur die Programmdateien und
+startet neu. Beispielpaket, Speicherort und Katalogdaten bleiben erhalten.
+Währenddessen den Datenträger angeschlossen lassen.
+Bei einem Fehler beim Dateitausch versucht der Updater, die vorherige
+Fassung wiederherzustellen. Die Sicherung eines erfolgreichen Updates
+liegt in FX-Update-… unter Vorher. Für eine manuelle Rückkehr die App
+schließen und die Dateien aus Vorher in den Programmordner zurückkopieren.
+Die Sicherung enthält keine Bibliotheksdaten. Diese separat sichern.
+
+Die App nutzt .NET Framework 4.8 und Microsoft Edge WebView2 Runtime.
+Falls WebView2 auf einem PC fehlt, gibt es die Runtime bei Microsoft
+unter https://developer.microsoft.com/microsoft-edge/webview2/
+Das Programm ist nicht digital signiert.
+
+Es gibt zwei Ausgaben. Die leere Ausgabe enthält keine Motive.
+Liegt beim ersten Start Beispielpaket.zip neben der EXE, übernimmt die App
+„Morgen im Tal“ und „Abend am See“ mit jeweils drei Textvarianten.
+Diese ZIP darf für den Start gepackt bleiben. Im Profil kannst du die
+Beispiele ausblenden. Bei der leeren Ausgabe kannst du sie auch nachträglich
+wie jedes andere ZIP importieren. Manuell importierte Bilder sind eigene Motive.
+
+2. DEIN PROFIL UND DEINE DATEIEN
+
+Oben rechts den Profilkreis anklicken. Nickname und Twitch-Kanal sind optional.
+Der Nickname steht auf dem Plakat. Ohne Nickname erscheint der Kanalname,
+ohne beides der Titel LIVE. Für Twitch genügt der Kanalname oder der Link.
+Die App ergänzt die Adresse auf dem Plakat sowie in Post und Kurztext.
+Wähle die Oberflächenfarbe und klicke auf „Profil speichern“.
+
+Unter dem Zahnrad zeigt „Speicherorte“ die Ordner für Bibliothek und Exporte.
+Standardmäßig liegen Bibliothek.json, Bilder und Exporte unter Katalogdaten
+neben der EXE. Beim Wechsel der Bibliothek wird im gewählten Ordner
+Katalogdaten geöffnet oder neu angelegt. Die bisherige Bibliothek bleibt
+an ihrem Platz. Jeder Bibliothek gehört ein eigenes Profil.
+Eine externe Auswahl wird in Speicherort.txt neben der EXE gemerkt.
+Bei einem anderen Laufwerksbuchstaben den Ordner ggf. erneut wählen.
+Falls die Bibliothek beim Start unlesbar ist oder ein Bild fehlt, kannst
+du eine andere Bibliothek öffnen. Stelle den fehlenden Bestand aus deiner
+Sicherung wieder her, bevor du den ursprünglichen Ordner erneut wählst.
+
+Für den USB-Stick ist „Neben der App“ mit „Standardordner“ am einfachsten.
+App schließen und den ganzen entpackten Ordner einschließlich Katalogdaten
+kopieren. So bleiben Profil und Bibliothek zusammen. WebView2 legt seinen
+temporären Browserordner auf dem jeweiligen PC an.
+
+3. THEMEN VERWALTEN
+
+Oben „Themen verwalten“ öffnen. Einen Namen eingeben und „Thema anlegen“
+anklicken. Auch leere Themen bleiben in dieser Bibliothek gespeichert.
+Links ein Thema auswählen, rechts den Namen ändern und „Umbenennen“ drücken.
+Für einen Wechsel einzelne Motive oder „Alle wählen“ markieren, ein anderes
+Zielthema auswählen und auf „Verschieben“ klicken. Bilder, Plakattitel und
+gespeicherte Texte bleiben erhalten. Nur leere Themen lassen sich löschen.
+Die Verwaltung zählt auch ausgeblendete Beispiele mit.
+
+„Thema öffnen“ filtert die Galerie. Beim nächsten Import ist das aktuell
+geöffnete Thema vorausgewählt. „Alle Motive“ hebt den Filter auf.
+
+4. MOTIVE UND TEXTE
+
+In der Galerie „Motive importieren“ wählen, dann ZIP, Ordner oder Einzelbild.
+Für einen Ordner mit Bildern und Texte.json bitte „Ordner auswählen“ verwenden.
+Die App zeigt vor der Übernahme eine Vorschau der Zuordnung.
+Für die Zuordnung neuer Bilder gibt es drei Möglichkeiten.
+
+• Ein bestehendes Thema als Ziel für alle neuen Bilder auswählen.
+• „+ Neues Thema“ anklicken und den Namen eingeben. Die App legt das Thema
+  erst beim Übernehmen neuer Bilder an. „Zur Auswahl“ geht zurück zur Liste.
+• „Automatisch aus Paket oder Ordner“ bewahrt auch mehrere Themen im ZIP.
+  Pro Bild gilt das Feld cat in Texte.json, sonst der direkte Unterordner
+  und zuletzt „Allgemein“. Neue Themennamen werden automatisch angelegt.
+
+Die Vorschau zeigt für jedes Motiv das Ziel. Du kannst es vor dem Übernehmen
+noch ändern. Bei bereits bekannten Bildern bleibt die bisherige Zuordnung
+bestehen. Zum Umsortieren „Themen verwalten“ öffnen.
+
+Eine Bilddatei ohne mitgelieferte Textdatei erhält allgemeine Textvorlagen.
+Wenn Texte.json im Paket liegt, muss jedes Bild genau zugeordnet sein.
+Fehlt ein Bild oder ein Eintrag, bricht der Import vor der Übernahme ab.
+Die Reihenfolge der Bilder ist unerheblich. Bei identischem Bildinhalt
+verhindert die App Dopplungen. Bei geänderten Vorlagen kannst du der
+Aktualisierung ausdrücklich zustimmen. Dadurch ersetzt du die gespeicherten
+Texte und die Bildbeschreibung aller markierten Motive. Die bearbeiteten
+Plakate und die gewählten Formate bleiben dabei erhalten.
+
+Motiv öffnen und rechts die Variante sowie Post, Kurztext, Alt-Text oder
+Sticker wählen. „Texte am Motiv speichern“ sichert alle Vorlagen für dieses
+Motiv. Die Bildbeschreibung gilt für alle Varianten. Wenn du verschiedene
+Alt-Texte eingetragen hast, fragt die App vor dem Vereinheitlichen nach.
+Der Editor ergänzt
+die sichtbare Plakatbeschriftung automatisch im Alt-Text. Stil, Farben,
+Formen und Bildformat ändern die Zuordnung der Vorlagen nicht.
+Die Plakatgestaltung kannst du separat als Entwurf speichern.
+Das fertige Plakat als PNG speichern. „Textdatei“ exportiert die gewählte
+Variante. Vorhandene Exporte bekommen bei Namensgleichheit eine laufende Nummer.
+
+ENTWÜRFE SPEICHERN UND ÖFFNEN
+
+Beim Klick auf ein Motiv kannst du die Zielplattformen ankreuzen oder
+„Ohne Auswahl öffnen“ wählen. Bereits gespeicherte Formate stehen direkt
+unter dem Motivnamen. Nach einem Neustart öffnet die App ohne weitere
+Auswahl den jüngsten Entwurf, sofern er zum Galeriefilter passt.
+
+„Entwurf speichern“ sichert genau eine Fassung pro Motiv und Auflösung.
+Erneutes Speichern ersetzt diesen Stand. Das umfasst die Plakattexte,
+Schriften, Farben, Stile, Positionen, Bildkorrekturen und den Ausschnitt.
+Wechsle oben in der Formatleiste zwischen den gewählten Größen und
+speichere jede Fassung. „Stand laden“ verwirft nach Bestätigung die
+Änderungen am aktuellen Format und öffnet den gespeicherten Stand.
+
+Die App speichert diese Plakate nur auf deinen Klick. Ungesicherte
+Änderungen gehen beim Beenden verloren. „Texte am Motiv speichern“ betrifft
+die Posting-Vorlagen. Ein PNG-Export ersetzt keinen bearbeitbaren Entwurf.
+Bei einem Profilwechsel behalten gespeicherte Plakate ihre Beschriftung.
+Eine gewählte Windows-Schrift sollte auch auf dem Ziel-PC installiert sein.
+
+EIGENE PLAKATVORLAGEN
+
+1. Gestalte ein Plakat. Wähle „Stil“ und „Als Vorlage speichern“.
+   Gib der Vorlage einen Namen. Bei gleichem Namen fragt die App nach,
+   bevor sie die bisherige Vorlage ersetzt.
+2. Öffne ein anderes Motiv und wähle das gewünschte Format. Unter „Stil“
+   findest du „Eigene Vorlagen“. Links siehst du die gespeicherten
+   Beispiele, rechts die Vorschau mit dem neuen Bild im Zielformat.
+3. Das neue Motiv behält zunächst seine Aufschrift. Mit dem ersten Haken
+   übernimmst du auch die Aufschrift der Vorlage. Entferne den zweiten,
+   wenn du Ausschnitt und Filter des neuen Motivs behalten möchtest.
+4. Klicke „Vorlage anwenden“. Prüfe den Bildausschnitt und lange Texte.
+   „Vorherige Gestaltung wiederherstellen“ holt den Stand vor der letzten
+   Anwendung zurück. „Entwurf speichern“ sichert das Ergebnis für dieses
+   Motiv in diesem Format. Die Vorlage lässt sich weiterverwenden.
+
+Die App speichert eigene Vorlagen mit kleinen Vorschaubildern in
+Katalogdaten\Plakatvorlagen.json. Sie gehören zur aktuellen Bibliothek
+und bleiben beim Export eines Motivpakets privat. Deine Posting-Texte
+bleiben beim jeweiligen Motiv.
+
+MIT EINEM BILD BEGINNEN
+
+Klicke unter „Stil“ auf „Blanko“. Das Bild liegt zentriert in Originalgröße
+auf dem Plakat. Bei 100 % entspricht ein Bildpixel einem Pixel im PNG.
+Die Bildschirmansicht ist verkleinert, damit du das ganze Bild siehst.
+Der helle Rahmen zeigt die Ausgabe. Die abgedunkelten Bereiche außerhalb
+des Rahmens helfen beim Ausrichten und erscheinen nicht im PNG.
+
+Ziehe das Bild an die gewünschte Stelle. Die Eckgriffe und der Regler
+„Größe“ unter „Bild“ skalieren es proportional. „Ganzes Bild“ passt das
+Motiv in die Fläche ein. Dabei kann der Hintergrund sichtbar bleiben.
+„Bild zurücksetzen“ stellt die Originalgröße und die mittige Lage wieder her.
+Ältere Entwürfe behalten beim Öffnen ihren gespeicherten Ausschnitt.
+
+Wähle unter „Stil“ den „Kopfbereich“ oder „Fußbereich“ und dann eine Form.
+Jeder Bereich lässt sich einzeln einblenden, ausblenden und verschieben.
+Unter „Schrift“ kannst du die leeren Textfelder selbst beschriften.
+
+Für einen mehrfarbigen Bogen wähle bei „Rand“ die Option „Versetzte
+Farbschichten“. Probiere vier Schichten, 18 Pixel Breite und 0 Pixel
+seitlichen Versatz. Erhöhe den Versatz für eine seitliche Verschiebung.
+Klicke die Farbfelder an oder gib die HEX-Werte direkt ein. „Für beide
+Bereiche“ überträgt die Randeinstellungen auf die andere Seite.
+Für schlichtere Formen gibt es Linien, Farbstreifen und „Ohne Rand“.
+
+MEHRERE PLATTFORMEN UND FORMATE
+
+Beim Öffnen oder unter „Exportieren“ eine oder mehrere Plattformen
+ankreuzen. Die App schlägt jeweils eine Größe vor. Klicke weitere Formate
+an, um sie hinzuzunehmen. Durch erneutes Anklicken entfernst du sie.
+„Auswahl aufheben“ ermöglicht den Export des aktuellen Formats als Einzelbild.
+
+Ein Foto ist der Inhalt. Der Feed ist die Liste der Beiträge, durch die
+du scrollst. Für einen Instagram-Beitrag eignen sich etwa 3:4 für ein
+hohes Porträt und 4:5 für ein Bild mit Titel. Ein Quadrat passt gut zu
+einem mittigen Logo, ein Panorama zu einer Gruppe oder Landschaft.
+Die Beispiele sind Vorschläge. Zeige auf ein Format oder wähle es mit
+der Tabulatortaste an, um den ausführlichen Tipp zu lesen.
+
+Ein gemeinsamer Dateiname ist vorgegeben und frei änderbar. Plattform
+und Auflösung werden ergänzt, das Datum auf Wunsch vorangestellt.
+Beispiel für einen Dateinamen mit Datum
+2027-01-01-Ausflug-Instagram-1080x1440.png
+
+Für besuchte Größen verwendet die App den jeweiligen Bearbeitungsstand,
+für andere Größen passt sie die aktuelle Gestaltung an. Mit „Aktuelle
+Gestaltung für alle Größen anpassen“ kannst du auch vorhandene Fassungen
+für diesen Export überspringen. Gespeicherte Entwürfe bleiben erhalten.
+Alle PNGs landen im gewählten Exportordner. Die App postet nichts.
+
+EXPORTARCHIV
+
+Im Exportarchiv findest du die ab Version 1.3 exportierten Plakate mit
+Vorschau, Datum, Uhrzeit, Plattform, Auflösung und Dateiname. Wähle eine
+Vorschau für die größere Ansicht. Die persönliche Markierung „Gepostet“
+setzt du selbst nach der Veröffentlichung. Auch wenn eine PNG verschoben
+wird, bleibt der Archiveintrag erhalten. Die kleine Vorschau ersetzt
+keine Sicherung der Original-PNG.
+
+Bereits exportierte Ziele sind mit einem Haken gekennzeichnet. Bei
+gleichem Motiv, gleicher Plattform und gleicher Auflösung ist vor dem
+erneuten Export eine Bestätigung erforderlich. In der Galeriesuche kannst
+du nach „Mit Entwurf“, „Exportiert“, „Noch nicht exportiert“ und „Gepostet“
+filtern. Das Archiv erfasst keine Exporte aus älteren App-Versionen.
+
+Plakatstudio.json und der Ordner Plakatvorschauen in Katalogdaten
+gehören zur jeweiligen Bibliothek. Für den Umzug den vollständigen
+Bibliotheksordner kopieren. Entwürfe, Verlauf und Vorschauen sind privat
+und bleiben beim Export eines Motivpakets außen vor.
+
+PLAKAT BEARBEITEN
+
+Klicke auf eine Schrift, den Kopfbereich, den Fußbereich oder das Motiv.
+Die passenden Werkzeuge öffnen sich links. Die Liste über dem Plakat
+erreicht auch verdeckte Elemente und noch leere Textfelder. Halte Alt
+beim Ziehen, um die ausgewählte Ebene unter anderen Ebenen zu bewegen.
+
+• Ziehen verschiebt. Pfeiltasten bewegen um 1 Pixel, mit Umschalt um 10.
+• Ecken skalieren proportional, mit Umschalt frei. Die mittleren Griffe
+  strecken eine Achse. Strg und ein seitlicher Griff neigen die Ebene.
+• Der Kreis dreht, mit Umschalt in Schritten von 15 Grad.
+• Strg+Z und Strg+Y nehmen Transformationen zurück und stellen sie wieder
+  her. Die Liste dieser Schritte gilt bis zum Motiv- oder Formatwechsel.
+• Der kreisförmige Pfeil setzt die ausgewählte Ebene zurück. Die Lupe
+  mit Minus schafft Platz für Griffe außerhalb des Plakats. Die Lupe
+  mit Plus zeigt das Ergebnis ohne Markierungen. Esc hebt die Auswahl auf.
+• Unter „Stil“ kann die Schrift beim Verschieben einer Form mitgehen.
+
+„Schrift“ bearbeitet jeweils einen der fünf Textblöcke, auch mehrzeilig.
+Ein Doppelklick auf eine Schrift markiert den Inhalt im Eingabefeld.
+Die App verwendet die eingebauten Schriften und die auf diesem Windows-PC
+verfügbaren Schriftfamilien. Leere Größenfelder werden automatisch angepasst.
+Die Größe bezieht sich auf den Entwurf vor der Skalierung. „Stilschrift“
+stellt die Typografie dieses Blocks zurück. „Wie getippt“ übernimmt die
+Groß- und Kleinschreibung. „Farben“ bietet Paletten, eine Verlaufsfläche
+und Eingabefelder für HEX sowie RGB. Das Auswahlfeld über der Farbfläche
+bestimmt, welchen Teil des Plakats du änderst.
+
+Die Formatleiste neben dem Motivnamen bleibt bei „Stil“, „Schrift“,
+„Farben“ und „Bild“ sichtbar. Bei einer einzigen Größe zeigt sie die
+Plattformen und das PNG-Format. Bei mehreren Größen klicke direkt auf
+ein Format oder nutze die Pfeile links und rechts von den Formaten.
+Die hervorgehobene Größe bearbeitest du gerade. Ein Punkt markiert
+Größen mit gespeichertem Entwurf. Die Exportauswahl bleibt erhalten.
+
+Mit Tab erreichst du die Leiste. Dort wechseln die Pfeiltasten links
+und rechts das Format. Pos1 und Ende springen zur ersten und letzten
+Größe. Die Pfeile neben dem Motivnamen wechseln weiterhin das Motiv.
+
+Eine gemeinsame Auflösung, etwa 9:16 für TikTok und WhatsApp, hat einen
+gemeinsamen Entwurf. Beim Export erhält jede Plattform eine eigene Datei.
+Über „Ohne Auswahl öffnen“ kannst du alle sieben PNG-Größen frei wählen.
+Weitere Ziele lassen sich beim Öffnen oder beim PNG-Export hinzufügen.
+Die Vorschläge sind PNG-Arbeitsgrößen für Bildbeiträge und Storys.
+Sie decken keine Videos ab. Plattformen können Vorschauen beschneiden
+oder Bedienelemente darüberlegen. Prüfe Titel und Adresse vor dem Posten.
+
+Instagram     1080 × 1440, 1080 × 1350, 1080 × 1080, 1080 × 566
+Facebook      1080 × 1350, 1080 × 1080, 1200 × 630 für Linkbilder
+Storys        1080 × 1920 für Instagram, Facebook und WhatsApp-Status
+TikTok        1080 × 1920 für Fotos im Vollbild
+X (Twitter)   1600 × 900 oder 1080 × 1080
+
+Bei 9:16 sitzt der Kopf oben, der Fuß unten. Die Bildmitte wächst.
+Im Querformat steht das Motiv rechts neben den Texten. Beim ersten Wechsel
+übernimmt das neue Format die bisherigen Transformationen angepasst.
+Anschließend bleiben Positionen, Drehung, Skalierung, Verformung und
+Ausschnitt je Format getrennt. Auch Stil, Beschriftungen, Schriftformatierung,
+Farben und Filter kannst du je Format unabhängig bearbeiten.
+
+„Frei“ bewegt den Bildausschnitt als eigene Ebene. Mit „Im Rahmen“ kannst
+du das Original hinter der festen Öffnung verschieben und vergrößern.
+„Ganzes Bild“ passt das vollständige Original ein. Dabei können freie
+Flächen entstehen. „Original 1:1“ steht bei Blanko zur Verfügung.
+Der Wechsel zwischen den Modi setzt die Lage
+des Bildes zurück. Mit Strg+Z kannst du den Wechsel rückgängig machen.
+Helligkeit, Kontrast, Sättigung und Sepia ändern nur das Motiv im Plakat.
+Das Original bleibt unverändert. Jede gewünschte Fassung als PNG sichern.
+
+5. WEITERGABE
+
+„ZIP exportieren“ im Zahnradmenü erstellt ein Paket aller sichtbaren
+Bibliotheksmotive einschließlich gespeicherter Posting-Texte. Suchfilter begrenzen
+den Export nicht. Jedes Bild bringt sein Thema mit. Leere Themen und
+ausgeblendete Beispiele bleiben außen vor. Das Profil,
+die Ordnerpfade und der automatisch ergänzte Twitch-Link sind nicht Teil
+des Pakets. Bitte eigene Texte und Bilder vor der Weitergabe prüfen.
+
+Auf dem anderen PC die leere Ausgabe entpacken und starten. Das Motivpaket
+über „Motive importieren“ laden. Zum Weitergeben der App ohne persönliche Daten
+immer die ursprüngliche Programm-ZIP verwenden.
+
+6. EIGENE PAKETE ERSTELLEN
+
+Am einfachsten die gewünschten Bilder in einer eigenen Bibliothek importieren,
+Texte eingeben, am Motiv speichern und „ZIP exportieren“ wählen.
+
+Alternativ einen Ordner mit Bilddateien und Texte.json (UTF-8) anlegen.
+Diese Dateien können auch in eine ZIP gepackt werden.
+Das folgende Beispiel gehört zu einem Bild namens meer.png.
+
+{
+  "meer.png": {
+    "title": "Am Meer",
+    "cat": "Reisen",
+    "caption": "Ein Schiff segelt vor der Küste.",
+    "tags": "Schiff Wasser",
+    "palette": "Lagune",
+    "posts": [
+      ["Wer kommt mit an Bord?", "Heute auf See!", "Mitsegeln"],
+      ["Land in Sicht! Wohin geht die Reise?", "Kurs halten!", "An Bord"],
+      ["Wir setzen die Segel. Bist du dabei?", "Leinen los!", "Zuschauen"]
+    ]
+  }
+}
+
+Je Bild ein eigener Schlüssel mit dem vollständigen Dateinamen inklusive
+Endung. Bei Unterordnern den Pfad relativ zur Texte.json verwenden,
+zum Beispiel Reisen/meer.png. Alternativ je Unterordner eine Texte.json.
+Ein bis drei Varianten pro Bild. Jede Zeile in posts besteht aus Post,
+Kurztext und Sticker in dieser Reihenfolge. Den Twitch-Link weglassen.
+cat ist der Name des Themas. Das optionale Feld subject legt unabhängig
+davon den ursprünglichen Plakattitel fest. Fehlt es, verwendet die App
+beim ersten Import das Zielthema als Vorlage für den Titel.
+title, cat, caption, tags und palette sind optional. Vorhandene n-Werte
+sind zulässig. Zugeordnet wird über den Dateipfad, nicht über die Nummer.
+
+Formate: PNG, JPG, JPEG, WebP. Für Plakate eignen sich Querformate ohne
+Schrift. Maximal 32 MB und 48 Megapixel je Bild, 4 MB je Texte.json,
+1.000 Bild- und Textdateien und 512 MB entpackt je Import.
+Für den Export großer Sammlungen separate Bibliotheken verwenden.
+Keine verschlüsselten ZIP-Dateien. Die App importiert keine alten
+Projektdateien wie PSD, MP4 oder deren Projektpakete.

@@ -1,0 +1,24 @@
+<dialog class="pop" id="designSave">
+ <form id="designForm">
+  <div class="poptop"><h2>Plakatvorlage speichern</h2><button type="button" data-close aria-label="Schließen">✕</button></div>
+  <div class="presetSummary"><img id="designThumb" alt="Vorschau der Vorlage"><div>
+   <label>Name der Vorlage<input required id="designName" maxlength="60" placeholder="z. B. Sommerabend" autocomplete="off"></label>
+   <p class="hint" id="designSize"></p>
+  </div></div>
+  <p class="hint">Die Vorlage enthält die Gestaltung und die Aufschrift. Beim Anwenden kannst du die Beschriftung des neuen Motivs behalten. Posting-Texte bleiben beim jeweiligen Motiv.</p>
+  <output id="designError" role="status"></output><button class="primary" id="commitDesign">Vorlage speichern</button>
+ </form>
+</dialog>
+<dialog class="pop" id="designPicker">
+ <div class="poptop"><h2>Eigene Plakatvorlagen</h2><button data-close aria-label="Schließen">✕</button></div>
+ <p class="hint" id="noDesigns"></p>
+ <div id="designWorkspace">
+  <section><input type="search" id="findDesign" placeholder="Vorlage suchen" aria-label="Vorlage suchen"><div id="designList"></div></section>
+  <section><div id="designPreview"><canvas id="designCanvas"></canvas></div><p id="previewStatus" role="status" class="hint"></p></section>
+ </div>
+ <div id="designOptions">
+  <label class="toggle"><input id="includeWords" type="checkbox">Aufschrift der Vorlage übernehmen</label>
+  <label class="toggle"><input id="includePhoto" type="checkbox" checked>Bildausschnitt und Filter der Vorlage übernehmen</label>
+  <div class="designActions"><button id="deleteDesign" class="under">Vorlage löschen</button><button id="useDesign" class="primary">Vorlage anwenden</button></div>
+ </div>
+</dialog>

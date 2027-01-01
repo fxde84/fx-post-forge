@@ -1,0 +1,220 @@
+FX POST FORGE  ·  1.8.0.0  ·  WINDOWS x64
+
+1. START AND MIGRATION
+
+Extract the entire application ZIP into a writable folder. Keep FXPostForge.exe,
+the three DLLs, Anleitung.txt and Lizenzen together. Run FXPostForge.exe.
+You need .NET Framework 4.8 and Microsoft Edge WebView2 Runtime. The Windows
+executable is unsigned. The German interface requires no login. In this guide,
+words in quotes match the controls in the app.
+
+FXPostForge-Leer-Windows-x64.zip starts with an empty library. The other
+build includes Beispielpaket.zip with two sample landscapes and three sets
+of text per image. Keep the sample ZIP compressed next to the executable
+on first launch. You can hide the samples in your profile. Examples imported
+manually are treated like your own images.
+
+When upgrading from versions 1.0 through 1.7, quit both applications and
+back up the application folder as well as any external library. Copy only
+the program files from the empty package into the existing folder. Keep
+Katalogdaten, Speicherort.txt, Updatepruefung.txt and Beispielpaket.zip.
+Start FXPostForge.exe and update shortcuts. Existing categories become topics.
+The standard source build uses a different Retro font and ornaments from
+the original local edition. Check old layouts and typography before export.
+
+2. GALLERY, PROFILE AND STORAGE
+
+Use the search field and “Filter” to find text, select formats or sort
+images. Choose one of four views. Click the logo to reset the gallery.
+“Entwürfe” lists images with saved layouts. “Editor” resumes your session,
+opens an available image or offers import when the library is empty.
+Settings and the export archive open in dialogs.
+
+Select the profile circle at the top right. A nickname and Twitch channel
+are optional. The poster uses the nickname, then the channel name, then
+LIVE as a fallback. Enter a channel name or link to add the address to
+the poster and append the link to the post and short text. Choose a color
+and click “Profil speichern”. Saved posters retain their existing lettering.
+
+Open the gear menu and choose “Speicherorte”. The default Katalogdaten
+folder next to the executable contains Bibliothek.json, Bilder and Exporte.
+You can choose a library and an export destination independently. Selecting
+a parent folder opens or creates its Katalogdaten subfolder. Speicherort.txt
+remembers an external selection. The old library stays where it is. Save
+all work before switching. Each library has its own profile, designs,
+drafts and archive. If an image is missing or the index is unreadable, open
+a different library and restore the damaged library from a backup.
+
+For a USB drive, choose “Neben der App” and “Standardordner”. Quit the app
+and copy the entire folder, including Katalogdaten. Copy external libraries
+and exports separately. Reselect any paths affected by drive letter changes.
+WebView2 maintains browser data in the PC's temporary folder.
+
+3. TOPICS AND IMPORT
+
+Select “Themen verwalten” to create or rename a topic. Select one or more
+images, choose a destination and click “Verschieben”. Moving an image keeps
+its poster title and copy intact. Only empty topics can be deleted. Hidden
+samples still count. “Thema öffnen” filters the gallery and preselects the
+topic for the next import. “Alle Motive” clears the filter.
+
+Use “Motive importieren” for a ZIP, folder or single image. Choose a folder
+when importing pictures with Texte.json. Select an existing topic or use
+“+ Neues Thema”. New topics are created when new images are accepted.
+“Automatisch aus Paket oder Ordner” uses each image's cat field, then its
+immediate folder, then Allgemein. Review the preview before committing.
+
+Identical files are detected by content. Existing images keep their topic.
+Explicitly accepting text updates replaces saved copy and the common
+description for the selected images. It preserves poster edits and output
+selections. Images without a metadata file receive general templates.
+If metadata is included, each listed path must match an image and each
+image must be mapped. An incomplete package stops before import.
+
+4. DESIGN A POSTER
+
+Open a gallery image and select one or more platforms and sizes. Choose
+“Ohne Auswahl öffnen” to make all seven sizes available. A recent matching
+saved draft can open automatically. Switch formats in the toolbar beside
+the title. With keyboard focus there, use Left, Right, Home or End. A dot
+marks a saved draft. The arrows beside the image name change the image.
+
+“Stil” offers twelve styles and “Blanko”. In Blanko, one original pixel
+maps to one exported pixel at 100%. The editor scales the preview to fit.
+Only the bright frame is exported. Drag to position, use the corners to
+scale and choose “Ganzes Bild” to fit the image. Uncovered background
+appears in the export. “Bild zurücksetzen” recenters the original.
+
+Show or hide “Kopfbereich” and “Fußbereich” independently. Select shapes,
+border colors and widths. For a layered border, try “Versetzte Farbschichten”
+with four layers, 18 pixels and zero offset. “Für beide Bereiche” copies
+the settings across. You can move text together with a shape.
+
+Click a layer or use the selector above the preview for obscured elements.
+Alt-drag moves the selected layer beneath overlapping elements. Arrows
+nudge by one pixel, Shift by ten. Corners scale proportionally, Shift
+allows independent scaling, side handles stretch and Ctrl plus a side
+handle skews. Rotate with the circle, using Shift for 15-degree increments.
+Ctrl+Z and Ctrl+Y undo and redo transformations until you switch images
+or sizes. The curved arrow resets a layer. Zoom out to reach distant
+handles, or zoom in to preview without selection marks.
+
+“Schrift” edits five independent text blocks with multiline support.
+Double-click a label to select its text. Empty size fields fit automatically.
+“Stilschrift” resets the block typography. “Wie getippt” preserves case.
+Install matching Windows fonts on another PC for consistent results.
+“Farben” offers palettes, a gradient picker, HEX and RGB fields.
+
+Under “Bild”, use “Frei” for a free layer, “Im Rahmen” to reposition inside
+a fixed opening or “Ganzes Bild” to fit. Blanko also has “Original 1:1”.
+Switching modes resets placement. Ctrl+Z reverses the switch. Brightness,
+contrast, saturation and sepia leave the original image unchanged.
+
+The lower left arrow hides tool options. Selecting a tool reopens them.
+The panel icon above the poster toggles the text panel separately. On
+narrow windows it overlays the workspace. Esc dismisses a dialog or
+overlay first, then clears the selection, then returns to the gallery.
+
+5. SAVE COPY, DRAFTS AND REUSABLE TEMPLATES
+
+Select a variant, then “Post”, “Kurztext”, “Alt-Text” or “Sticker”.
+“Texte am Motiv speichern” saves all variants. The scene description is
+shared. If manual descriptions differ, the app asks before combining them.
+Visible poster text is added to the alternative text. “Textdatei” writes
+the current variant as a text file.
+
+“Entwurf speichern” saves one editable layout per image and resolution.
+Saving again replaces it. Use “Stand laden” to restore it after confirmation.
+Save each format you want to keep. Switching views retains session edits.
+The app asks about unsaved changes on normal close. Save copy and layouts
+separately before quitting. Exporting a PNG does not save a draft.
+
+Choose “Stil” and “Als Vorlage speichern”. Name the design and confirm
+any replacement. For another image choose “Eigene Vorlagen” and preview
+the selected design in the target format. By default the target keeps
+its words and takes the template's crop and filters. The two checkboxes
+change those choices. Choose “Vorlage anwenden”, inspect the result and
+save the draft. “Vorherige Gestaltung wiederherstellen” restores the
+previous layout for that format during the session.
+
+6. EXPORT AND ARCHIVE
+
+“Exportieren” lets you add sizes or clear the selection for a single PNG.
+Use a shared base filename. The app adds platform and dimensions and can
+prefix the date. Existing names receive a number. The following sizes are
+editing presets. Check platform cropping and overlays before posting.
+
+1080 × 1440  Tall portrait       Instagram
+1080 × 1350  Feed portrait       Instagram, Facebook
+1080 × 1920  Full screen         Instagram, Facebook, TikTok, WhatsApp
+1080 × 1080  Square              Instagram, Facebook, X
+1600 × 900   Landscape           X
+1080 × 566   Panorama            Instagram
+1200 × 630   Link image         Facebook
+
+The portrait story adds space in the middle. Wide formats place the
+picture beside the lettering. A new size initially adapts the design.
+Later edits stay separate for each size. Platforms sharing a size use
+one draft and receive separate PNGs. “Aktuelle Gestaltung für alle Größen
+anpassen” adapts the active design for this export without replacing
+saved drafts. The application does not publish to any network.
+
+“Exportarchiv” lists previews, filenames, dates, platforms and dimensions.
+Mark “Gepostet” manually. Repeating an image, platform and resolution
+requires confirmation. Moving a PNG leaves its entry intact. A preview
+cannot restore the full image. Plakatstudio.json, Plakatvorschauen and
+Plakatvorlagen.json are library-specific and excluded from shared ZIPs.
+
+7. SHARE AND CREATE PACKAGES
+
+“ZIP exportieren” includes the library's images, assigned topics and
+saved texts across all search results. Hidden samples, empty topics,
+profile, folder settings and automatically appended channel links are
+excluded. Inspect images and manually entered text before sharing.
+Use a clean application ZIP if sharing is authorized. A media package
+cannot replace a full library backup.
+
+Place a UTF-8 file named Texte.json beside the images, or use one file
+per subfolder. Use relative paths including extensions, such as sea.png
+or Travel/sea.png. A ZIP can contain these same files.
+
+{
+  "sea.png": {
+    "title": "At sea",
+    "cat": "Travel",
+    "subject": "Summer voyage",
+    "caption": "A ship sails along the coast.",
+    "tags": "ship water",
+    "palette": "Lagune",
+    "posts": [
+      ["Where should we sail next?", "At sea today", "Join us"],
+      ["Land in sight!", "Back ashore", "Explore"]
+    ]
+  }
+}
+
+Supply one to three posts. Each row contains the full post, short text
+and sticker in that order. Omit the automatic Twitch link. The other
+fields are optional. The subject supplies a poster title independent
+of topic changes. If absent, the initial destination topic supplies
+the title. File paths determine the mapping. Numeric n values are ignored.
+
+PNG, JPG, JPEG and WebP are supported. Maximum size per image is 32 MiB
+and 48 megapixels. Each Texte.json can be up to 4 MiB. Imports allow
+1,000 image and metadata files totalling up to 512 MiB uncompressed.
+Split large collections across libraries. Encrypted ZIPs, video files
+and layered project formats are unsupported.
+
+8. UPDATES
+
+Open the gear menu and “Version und Updates”. Updatepruefung.txt remembers
+the startup check preference. Standard builds have no online source.
+A configured build contacts GitHub for version information. GitHub receives
+network information such as the IP address. This request contains no library
+images, profile or copy. You can keep editing offline.
+
+Save all work before approving a package and restart. Keep the drive
+connected. The helper validates the signature and package, backs up
+program files under FX-Update-…/Vorher and attempts recovery on early
+failure. For manual recovery, exit the app and copy those files back
+including Lizenzen. Back up your library separately.

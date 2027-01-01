@@ -1,0 +1,123 @@
+<main id="studio" aria-label="Plakat gestalten" tabindex="-1" hidden>
+<header class="editorHeader">
+<div class="pager"><button id="prior" aria-label="Vorheriges Bild"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+<div id="motifLabel"><span id="activeTopic"></span><strong id="motifName"></strong></div>
+<button id="after" aria-label="Nächstes Bild"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
+<nav id="formatBar" aria-label="Plattformen und Formate">
+<button id="previousFormat" aria-label="Vorheriges Format" title="Vorheriges Format"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+<div id="sizes" role="group" aria-label="Format bearbeiten"></div>
+<button id="nextFormat" aria-label="Nächstes Format" title="Nächstes Format"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+<span id="formatInfo" role="status"></span>
+</nav>
+<div id="editorActions"><button class="bordered" id="keepDraft">Entwurf speichern</button>
+<button id="saveMix" class="primary" disabled>Exportieren</button></div>
+</header>
+<div class="desk">
+<aside id="toolRail" aria-label="Werkzeugleiste">
+<div class="tabrow" id="tools" role="group" aria-label="Werkzeuge">
+<button><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M17.5 13v9M13 17.5h9"/></svg>Stil</button>
+<button><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 8V4h16v4M12 4v16m-4 0h8"/></svg>Schrift</button>
+<button><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0 0 20c4 0-1-6 4-6h1a5 5 0 0 0 5-5c0-5-5-9-10-9Z"/><g fill="currentColor" stroke="none"><circle cx="7" cy="10" r="1.6"/><circle cx="12" cy="7" r="1.6"/><circle cx="17" cy="10" r="1.6"/><circle cx="7" cy="15.5" r="1.6"/></g></svg>Farben</button>
+<button><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2.5" y="3.5" width="19" height="17" rx="3"/><circle cx="8" cy="9" r="1.7"/><path d="m3 18 5-5 3 3 5-6 5 6"/></svg>Bild</button>
+</div>
+<button id="foldTools" aria-controls="toolOptions" aria-expanded="true" title="Werkzeugoptionen ausblenden" aria-label="Werkzeugoptionen ausblenden"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+</aside>
+<section class="controls" id="toolOptions" aria-label="Werkzeugoptionen">
+<div id="design">
+<div id="looks" class="tool">
+<div class="section">Plakatvorlagen<button id="saveDesign">Als Vorlage speichern</button></div>
+<div class="startStyles"><button id="blankStyle">＋ Blanko</button><button id="myStyles">Eigene Vorlagen</button></div>
+<button id="beforeDesign" class="under" hidden>Vorherige Gestaltung wiederherstellen</button>
+<div class="section">Stilvorlagen<button id="resetLook">Originalstil</button></div>
+<div id="presets" role="group" aria-label="Stilvorlagen"></div>
+<p id="genre" class="hint"></p>
+<div class="tabrow" id="sides"><button>Kopfbereich</button><button>Fußbereich</button></div>
+<div class="section"><span id="shapeTitle">Form</span><button id="hideShape">Ausblenden</button></div>
+<div id="topShapes" class="shapes" role="group" aria-label="Form des Kopfbereichs"></div>
+
+<div id="bottomShapes" class="shapes" role="group" aria-label="Form des Fußbereichs"></div>
+<div id="edgeTools">
+<div class="section">Rand<button id="matchSides">Für beide Bereiche</button></div>
+<select id="edgeStyle" aria-label="Rand auswählen"><option value="original">Wie in der Stilvorlage</option><option value="plain">Ohne Rand</option><option value="single">Einfache Linie</option><option value="double">Doppelte Linie</option><option value="bands">Farbstreifen</option><option value="offset">Versetzte Farbschichten</option></select>
+<div id="edgeParams"><label>Breite · px<input id="edgeWidth" type="number" min="1" max="30"></label><label>Schichten<input id="edgeCount" type="number" min="2" max="5"></label><label>Versatz · px<input id="edgeShift" type="number" min="-32" max="32"></label></div>
+<div id="edgeColors"></div>
+</div>
+<label class="inline"><input type="checkbox" id="carry">Schrift mit der Form bewegen</label>
+</div>
+<div id="lettering" class="tool">
+<div class="section">Schrift<button id="resetFont">Stilschrift</button></div>
+<select id="textPart" aria-label="Text auswählen"></select>
+<div id="textBoxes"><textarea id="brandText" maxlength="180" rows="2" spellcheck="false"></textarea><textarea id="line1" maxlength="180" rows="2" spellcheck="false"></textarea><textarea id="line2" maxlength="180" rows="2" spellcheck="false"></textarea><textarea id="live" maxlength="180" rows="2" spellcheck="false"></textarea><textarea id="url" maxlength="180" rows="2" spellcheck="false"></textarea></div>
+<div class="pair family"><label>Schriftart<select id="family"></select></label><label>Größe · px<input id="fontSize" type="number" placeholder="Auto" min="6" max="600"></label></div>
+<div class="tabrow" id="fontStyle">
+<button data-f="bold" title="Fett"><b>F</b></button><button data-f="italic" title="Kursiv"><i>K</i></button><button data-f="underline" title="Unterstreichen"><u>U</u></button><button data-f="strike" title="Durchstreichen"><s>S</s></button>
+<select aria-label="Schreibweise" id="letterCase"><option value="">Wie im Stil</option><option value="own">Wie getippt</option><option value="upper">GROSS</option><option value="lower">klein</option></select></div>
+<div class="tabrow" id="align"></div>
+<div class="pair"><label>Zeichenabstand · px<input type="number" id="spacing" min="-15" max="100" placeholder="Auto"></label><label>Zeilenhöhe · %<input type="number" id="leading" min="50" max="250"></label></div>
+<div class="pair"><button class="tone" id="textFill">Schriftfarbe</button><button class="tone" id="textEdge">Konturfarbe</button></div>
+<div class="pair"><label>Kontur · px<input type="number" id="stroke" min="0" max="40" placeholder="Auto"></label><label class="inline"><input type="checkbox" id="shadow">Schatten</label></div>
+<details id="bend"><summary>Text verformen</summary><div class="tabrow" id="warpList"></div><label id="bends">Stärke<input type="number" min="-100" max="100" id="amount"></label></details>
+<label>Textvorlage fürs Plakat<select id="template"><option value="base">Zum Motiv</option><option value="live">Heute live</option><option value="team">Mit der Gilde</option><option value="community">Community-Abend</option><option value="boss">Bosskampf</option><option value="speed">Bestzeit</option><option value="tour">Auf Tour</option><option value="rank">Rangliste</option><option value="farm">Hofleben</option><option value="night">Horrornacht</option><option value="start">Erste Runde</option><option value="own">Eigener Text</option></select></label>
+<button id="defaultText" class="under">Vorlagentext wiederherstellen</button>
+</div>
+<div id="colors" class="tool" hidden>
+<div class="section">Eigene Farbe<button id="clearTone">Farbe zurücksetzen</button></div>
+<select id="toneTarget" aria-label="Farbe für"></select>
+<div id="tones"></div>
+<div id="sv"><i></i></div>
+<input id="hue" type="range" min="0" max="359" aria-label="Farbton">
+<div class="channels"><span id="chip"></span><label>HEX<input id="hex" maxlength="7" spellcheck="false"></label><label>R<input id="red" type="number" min="0" max="255"></label><label>G<input id="green" type="number" min="0" max="255"></label><label>B<input id="blue" type="number" min="0" max="255"></label></div>
+<div class="section">Kopfbereich<button id="restore">Vorlagenfarben</button></div>
+<div id="heads" class="palettes" role="group" aria-label="Farben für den Kopfbereich"></div>
+<div class="section">Fußbereich<button id="same">Wie Kopfbereich</button></div>
+<div id="feet" class="palettes" role="group" aria-label="Farben für den Fußbereich"></div>
+</div>
+<div class="tool" id="photoTools" hidden>
+<div id="framing">
+<div class="section">Bildausschnitt<button id="center">Bild zurücksetzen</button></div>
+<div class="tabrow" id="photoMode"></div><p class="hint" id="modeHint"></p>
+<label class="filter" id="zoomRow" hidden>Größe<input id="photoZoom" type="range" min="2" max="300"><output id="zoomValue"></output></label>
+<div class="section">Bild anpassen<button id="resetFilters">Zurücksetzen</button></div>
+<div id="filters"></div><div class="tabrow" id="filterLooks"></div>
+<button id="resetAll" class="under">Anordnung zurücksetzen</button>
+</div>
+<p class="hint">Die Korrekturen gelten nur für das Motiv. Das Original bleibt erhalten.</p>
+</div>
+</div>
+<div id="material" hidden><div class="section">Originaldateien</div><div id="angles" class="tabrow"></div></div>
+<details id="files"><summary>Originalbild</summary>
+<div id="downloads"></div></details><div class="hint" id="notice"></div>
+<button id="remove" class="under" hidden>Lokales Bild entfernen</button>
+</section>
+<section class="proof">
+<div class="stagebar">
+<span id="layers"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 7l10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg></span>
+<select id="piece" aria-label="Ebene auswählen"></select>
+<button id="backPose" title="Transformation rückgängig (Strg+Z)">↶</button>
+<button id="nextPose" title="Transformation wiederholen (Strg+Y)">↷</button>
+<button id="resetPiece" title="Transformation der Ebene zurücksetzen" aria-label="Ebene zurücksetzen">⟲</button>
+<button id="fitView" title="Arbeitsfläche verkleinern oder einpassen" aria-label="Ansicht verkleinern"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M7 10h6m2 5 7 7"/></svg></button>
+<button id="enlarge" title="Großansicht" aria-label="Großansicht"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M7 10h6m-3-3v6m2 2 7 7"/></svg></button>
+<button id="gopanel" aria-controls="posting" aria-label="Posting-Text" title="Posting-Text"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h18v16H3zM15 4v16"/></svg></button>
+</div>
+<div id="dragView"><div id="stage" tabindex="0" aria-label="Element im Plakat auswählen und ziehen"><img id="overhang" alt="" draggable="false" hidden><canvas id="surface"></canvas><svg id="guide" aria-hidden="true"></svg></div></div>
+
+<div class="savegroup"><div class="hint" id="dragHint"></div><div id="renderState" role="status"></div></div>
+</section>
+<section id="posting" class="writing" aria-labelledby="postTitle">
+<div class="section"><span id="postTitle">Posting-Text</span><button id="hidePosting" aria-label="Posting-Text ausblenden" title="Posting-Text ausblenden"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
+<div class="tabrow" id="editions" aria-label="Vorlage wählen"></div>
+<div class="tabrow" id="tabs"></div>
+<textarea id="post" rows="10" aria-label="Text bearbeiten" placeholder="Eigenen Text schreiben …"></textarea>
+<div class="line"><button class="under" id="undo">Vorlage laden</button><button class="under" id="blank">Neu schreiben</button></div>
+<button class="bordered" id="copy"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 9h12v12H9zM5 15H3V3h12v2"/></svg>Text kopieren</button>
+<div class="line"><button id="linkMix">Twitch-Link kopieren</button><button id="saveTxt">Textdatei ↓</button></div><div role="status" id="message"></div>
+<button id="saveTemplates" class="bordered">Texte am Motiv speichern</button><small class="hint">Speichert alle Posting-Varianten und die gemeinsame Bildbeschreibung. Das Plakat kannst du separat als PNG sichern.</small>
+<div class="draftPanel">
+<div class="section">Plakatentwurf<button id="reloadDraft">Stand laden</button></div>
+<div class="line"><span id="draftState" role="status"></span></div>
+<div id="draftChoices"></div>
+</div>
+</section>
+</div></main>
+<dialog id="light" aria-label="Großansicht"><canvas id="large"></canvas><button aria-label="Schließen">✕</button></dialog>
