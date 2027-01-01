@@ -6,6 +6,10 @@ Mit FX Post Forge gestaltest du auf Windows x64 aus einem Motiv Beiträge für s
 
 ![Editor mit Stilvorlagen, Landschaftsmotiv und Posting-Text](docs/images/Editor.jpg)
 
+## Windows-App starten
+
+Dieses Repository enthält die Quellen für **1.8.0.0**. Mit der [Bauanleitung für Windows](docs/de/Entwicklung.md) erstellst du beide portablen ZIPs. Das GitHub-Quellarchiv enthält keine startfertige App. Es gibt noch keine fertige Programmversion zum Download und keine aktive Online-Updatequelle.
+
 ## Dein erstes Plakat
 
 1. Entpacke die ganze Programm-ZIP in einen beschreibbaren Ordner. Starte **FXPostForge.exe**. Du brauchst .NET Framework 4.8 und Microsoft Edge WebView2 Runtime. Die Oberfläche ist deutsch.
@@ -17,7 +21,7 @@ Mit FX Post Forge gestaltest du auf Windows x64 aus einem Motiv Beiträge für s
 
 ## Entwicklungsstand
 
-Privates Entwicklungsprojekt auf Basis von **1.8.0.0**. Die [Bauanleitung](docs/de/Entwicklung.md) beschreibt den lokalen Build. Es gibt keinen öffentlichen Download und keine aktive Online-Updatequelle. Der Standardbuild verwendet generierte Beispiele, eine neue Retro-Gestaltung und mitgelieferte freie Schriften. Prüfe bei älteren Entwürfen vor dem Export den Textsatz. Die archivierten Programmdateien bleiben unverändert.
+Die [Windows-Tests](https://github.com/fxde84/fx-post-forge/actions/workflows/windows.yml) prüfen den Build, Galerie und Editor, Start und Neustart, ZIPs und simulierte Updates. Der Standardbuild verwendet generierte Beispiele, eine neue Retro-Gestaltung und mitgelieferte freie Schriften. Prüfe bei älteren Entwürfen vor dem Export den Textsatz.
 
 | Bereich | Inhalt |
 | --- | --- |

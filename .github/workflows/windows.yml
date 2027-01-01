@@ -1,0 +1,38 @@
+name: Windows checks
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: windows-2025
+    timeout-minutes: 15
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Install browser test dependency
+        run: npm.cmd ci --ignore-scripts --no-audit --no-fund
+      - name: Verify WebView2 SDK and build portable packages
+        run: |
+          & ./scripts/setup.ps1
+          $build = & ./scripts/bauen.ps1
+          "FORGE_BUILD=$build" >> $env:GITHUB_ENV
+      - name: Test offline interface in Chrome
+        run: node tests/ansicht.cjs "$env:FORGE_BUILD"
+      - name: Check packages and simulate updates
+        run: ./scripts/update-test.ps1 -LocalBuild "$env:FORGE_BUILD" -Prozess
+      - name: Test first launch and restart in WebView2
+        run: ./scripts/test-app.ps1

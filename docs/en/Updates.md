@@ -4,7 +4,7 @@
 
 ## Current status
 
-Default builds have no network source. The private source repository is separate from any future public download location. The update code handles stable versions. The executable has no Authenticode signature. A manifest signature verifies update metadata only.
+Default builds have no network source. Publishing the source code does not configure an update feed. The update code handles stable versions. The executable has no Authenticode signature. A manifest signature verifies update metadata only.
 
 Follow the [local test instructions](Development.md) to check both ZIPs, simulated responses, signed packages, a successful process handoff and recovery from an early failure. The simulation uses a temporary certificate and a test version of 1.7.0.0. Keep all simulation packages local.
 

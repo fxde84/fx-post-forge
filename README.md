@@ -6,18 +6,22 @@ Turn one image into social posts in seven sizes on Windows x64. Keep a separate 
 
 ![Poster editor with style controls, a landscape preview and post text](docs/images/Editor.jpg)
 
+## Run the Windows app
+
+This repository contains the source for **1.8.0.0**. [Build the app on Windows](docs/en/Development.md) to create the two portable ZIPs. The GitHub source archive contains code only. No prebuilt release or online update feed is available.
+
 ## Start with one image
 
 1. Extract the entire application ZIP into a writable folder and run **FXPostForge.exe**. The app uses .NET Framework 4.8 and Microsoft Edge WebView2 Runtime. The interface is in German.
 2. Select **Motive importieren** in the gallery. Choose a picture, folder or ZIP. Review the destination topic and confirm.
 3. Open an image, select your formats and choose **Stil** for a template or **Blanko** for the original image. The side panels collapse independently.
-4. Save the editable layout with **Entwurf speichern** for each size. Save copy separately with **Texte am Motiv speichern**. Choose **Exportieren** to write the PNGs.
+4. Save the editable layout with **Entwurf speichern** for each size. Save post text separately with **Texte am Motiv speichern**. Choose **Exportieren** to write the PNGs.
 
 [View the gallery with generated examples](docs/images/Galerie.jpg)
 
 ## Source status
 
-Private development repository based on **1.8.0.0**. Build from source using the [Windows instructions](docs/en/Development.md). There is no public download or online update feed configured. The standard build uses generated samples, a new Retro treatment and bundled open fonts. Check text placement before re-exporting older designs. Archived binaries are unchanged.
+[Windows checks](https://github.com/fxde84/fx-post-forge/actions/workflows/windows.yml) cover the build, gallery and editor, startup and restart, ZIPs and simulated updates. The standard build uses generated samples, a new Retro treatment and bundled open fonts. Check text placement before re-exporting older designs.
 
 | Area | Contents |
 | --- | --- |

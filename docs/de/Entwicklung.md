@@ -25,6 +25,8 @@ Jeder Aufruf erzeugt ein eigenes Verzeichnis unter **work/AppBuild**. Den zurüc
 
 ## Tests
 
+Der [Windows-Workflow](../../.github/workflows/windows.yml) läuft bei jedem Push auf main oder auf manuellen Aufruf. Er verwendet generierte Testdaten und hat nur Lesezugriff auf das Repository. Programmdateien, Bibliotheken und Bildschirmfotos bleiben auf dem temporären Testrechner. Für die lokalen Tests dieselbe PowerShell-Sitzung mit $build offen lassen.
+
 ```powershell
 & ./scripts/test-app.ps1
 npm.cmd ci --ignore-scripts --no-audit --no-fund

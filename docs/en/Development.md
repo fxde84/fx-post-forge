@@ -25,6 +25,8 @@ Each build creates a new directory under **work/AppBuild**. Use the returned pat
 
 ## Tests
 
+The [Windows workflow](../../.github/workflows/windows.yml) runs on pushes to main or on manual request. It uses generated fixtures and read-only repository access. Executables, libraries and screenshots stay on the temporary runner. To run the same checks locally, keep the PowerShell session with $build open.
+
 ```powershell
 & ./scripts/test-app.ps1
 npm.cmd ci --ignore-scripts --no-audit --no-fund

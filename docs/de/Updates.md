@@ -1,10 +1,10 @@
 # FX Post Forge für Windows x64
 
-## Vor der ersten öffentlichen Version
+## Vor dem ersten Online-Update
 
-Die lokalen ZIPs unter work/AppBuild sind für Tests ohne Netz bestimmt. Ein späterer Online-Build muss bereits bei der ersten Verteilung das festgelegte öffentliche Download-Repository und ein öffentliches RSA-Zertifikat enthalten. Der lokale Teststand kann die Quelle nicht nachträglich aus dem Netz laden. Wer die erste Online-Ausgabe erhält, kann alle kompatiblen Folgeversionen direkt in der App installieren.
+Das öffentliche Quellrepository aktiviert keine Updatequelle. Die lokalen ZIPs unter work/AppBuild sind für Tests ohne Netz bestimmt. Ein späterer Online-Build muss bereits bei der ersten Verteilung das festgelegte öffentliche Download-Repository und ein öffentliches RSA-Zertifikat enthalten. Der lokale Teststand kann die Quelle nicht nachträglich aus dem Netz laden. Wer die erste Online-Ausgabe erhält, kann alle kompatiblen Folgeversionen direkt in der App installieren.
 
-Die aktuelle Ausgabe prüft stabile Versionen. Ein Beta-Kanal ist noch offen. Das Zertifikat verifiziert die Update-Metadaten. Die Windows-EXE hat weiterhin keine Authenticode-Signatur. Keine Veröffentlichungen aus diesem Projekt ohne Auftrag. Nur den Standardbuild mit geklärten Rechten weitergeben. Vorher den echten Abruf, den Wechsel auf einem zweiten PC und den Grenzfall beim Neustart prüfen.
+Die aktuelle Ausgabe prüft stabile Versionen. Ein Beta-Kanal ist noch offen. Das Zertifikat verifiziert die Update-Metadaten. Die Windows-EXE hat weiterhin keine Authenticode-Signatur. Nur den Standardbuild mit geklärten Rechten weitergeben. Vorher den echten Abruf, den Wechsel auf einem zweiten PC und den Grenzfall beim Neustart prüfen.
 
 ## Lokale Tests
 

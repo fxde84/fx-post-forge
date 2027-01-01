@@ -2,11 +2,11 @@
 
 ## English
 
-This is a private source repository. No open-source license has been selected for the application, branding or documentation. Obtain the owner's approval before distributing them. Separate third-party terms apply to the following files. The standard build embeds the three fonts under assets/fonts and ships their original notices in Lizenzen.
+The source code is publicly viewable. No open-source license has been selected for the application, branding or documentation. Obtain the owner's approval before distributing them. Separate third-party terms apply to the following files. The standard build embeds the three fonts under assets/fonts and ships their original notices in Lizenzen.
 
 ## Deutsch
 
-Dies ist ein privates Quellrepository. Für App, Kennzeichen und Dokumentation wurde keine Open-Source-Lizenz festgelegt. Eine Weitergabe setzt die Zustimmung des Inhabers voraus. Für die folgenden Bestandteile gelten eigene Bedingungen. Der Standardbuild bettet die drei Schriften aus assets/fonts ein und liefert die Originalhinweise unter Lizenzen mit.
+Der Quellcode ist öffentlich einsehbar. Für App, Kennzeichen und Dokumentation wurde keine Open-Source-Lizenz festgelegt. Eine Weitergabe setzt die Zustimmung des Inhabers voraus. Für die folgenden Bestandteile gelten eigene Bedingungen. Der Standardbuild bettet die drei Schriften aus assets/fonts ein und liefert die Originalhinweise unter Lizenzen mit.
 
 | Component · Bestandteil | Use · Nutzung | Terms · Bedingungen |
 | --- | --- | --- |
