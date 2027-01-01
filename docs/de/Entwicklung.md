@@ -42,7 +42,7 @@ Die Browserprüfung benötigt playwright-core und ein installiertes Chrome. Für
 
 - **src/windows** enthält die Windows-Oberfläche und die Schnittstelle zu WebView2 in App.cs. Bibliothek.cs verwaltet Bilder und Metadaten, Studio.cs speichert Entwürfe, Vorlagen und Exportverlauf.
 - **src/ui** enthält die Navigation, Galerie, Dialoge und den Editor. werkzeuge.js definiert die Ausgabegrößen. position.js nutzt die Höhe als Schlüssel für Transformationen. Prüfe diesen Schlüssel vor dem Hinzufügen gleich hoher Formate.
-- **scripts/build.cjs** kombiniert die lokalen Dateien und bettet die Schriften ein. **scripts/theme.cjs** erzeugt die Retro-Elemente. **tests/fixtures.ps1** erzeugt die Testbilder und Metadaten im jeweiligen Build.
+- **scripts/build.cjs** kombiniert die lokalen Dateien und bettet die Schriften ein. **scripts/theme.cjs** erzeugt die Retro-Elemente. **assets/examples** enthält die beiden Illustrationen und ihre Texte. **tests/fixtures.ps1** erzeugt zusätzliche Bilder für Testbuilds.
 - **assets** enthält die App-Kennzeichen, zwölf Paletten und drei Schriften mit Lizenztexten. **local** und **work** bleiben außerhalb von Git.
 
 Der optionale Schalter `-LocalRetro` an bauen.ps1 oder test-app.ps1 ist für lokale Vergleiche gedacht. Er benötigt unter local/retro die Datei Retro.otf, pro Palettenname die Endungen -03.png und -04.png sowie Struktur-1350.webp, Struktur-1440.webp und Struktur-1920.webp. Diese Dateien sind privat und fehlen in einem frischen Klon bewusst. Der Schalter ist für Online-Builds gesperrt. Vor älteren Plakatexporten die Typografie vergleichen.

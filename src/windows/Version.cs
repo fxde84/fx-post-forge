@@ -10,7 +10,16 @@ static class Forge {
  public const string Instance="SocialMediaKatalogPortable_v1";
  public const string Exe="FXPostForge.exe";
  public const string RestartArgument="--nach-update";
- public const int RestartWindowMs=4500;
+ public const string ReadyVariable="FXPOSTFORGE_RESTART_EVENT";
+ public const int RestartTimeoutMs=60000;
+ // Only a helper waiting for this specific launch owns the named event.
+ public static bool HelperWaiting(bool signal){
+  string name=System.Environment.GetEnvironmentVariable(ReadyVariable);
+  if(name==null||!name.StartsWith(@"Local\FXPostForge-Ready-",System.StringComparison.Ordinal))return false;
+  EventWaitHandle ready;
+  if(!EventWaitHandle.TryOpenExisting(name,out ready))return false;
+  using(ready){return !signal||ready.Set();}
+ }
  // Der Updatehelfer darf noch ein Handle besitzen, wenn die Sperre schon frei ist.
  public static bool TryEnter(Mutex guard){
   try{return guard.WaitOne(0);}

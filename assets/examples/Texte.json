@@ -1,0 +1,52 @@
+{
+  "morgen-im-tal.png": {
+    "title": "Morgen im Tal",
+    "cat": "Freie Landschaften",
+    "subject": "Morgen im Tal",
+    "caption": "Ein rot gestreifter Heißluftballon schwebt bei Sonnenaufgang über einem grünen Bergtal. Zwischen Tannen und Felsen schlängelt sich ein Fluss durch den Nebel.",
+    "tags": "Ballon Sonnenaufgang Berge Fluss",
+    "palette": "Lagune",
+    "posts": [
+      [
+        "Der erste Sonnenstrahl trifft die Bergspitze. Unten im Tal liegt noch Nebel. Steigst du mit in den Ballon?",
+        "Wir heben bei Sonnenaufgang ab.",
+        "Mitfliegen"
+      ],
+      [
+        "Von hier oben sieht der Fluss aus wie ein goldener Faden. Heute folgen wir ihm bis hinter die nächste Kurve.",
+        "Dem Fluss entlang, hoch über dem Tal.",
+        "Route ansehen"
+      ],
+      [
+        "Würdest du für diese Aussicht vor dem Wecker aufstehen? Ich bin schon mal im Korb.",
+        "Morgenluft und ein Platz im Ballon.",
+        "Einsteigen"
+      ]
+    ]
+  },
+  "abend-am-see.png": {
+    "title": "Abend am See",
+    "cat": "Freie Landschaften",
+    "subject": "Abend am See",
+    "caption": "Ein beleuchtetes Holzhaus steht auf einem Steg am Bergsee. Ein rotes Kanu liegt am Pfahl. Hinter den Tannen leuchten die letzten Sonnenstrahlen unter einer schmalen Mondsichel.",
+    "tags": "See Steg Kanu Hütte Dämmerung",
+    "palette": "Nacht",
+    "posts": [
+      [
+        "Das Kanu ist festgebunden, im Bootshaus brennt Licht. Ich bleibe noch auf dem Steg, bis sich der Mond im Wasser spiegelt.",
+        "Die letzten Minuten Licht am See.",
+        "Dabeisein"
+      ],
+      [
+        "Noch eine Runde mit dem Kanu oder lieber einen Tee auf dem Steg? Die erste Sternschnuppe zählt doppelt.",
+        "Kanu oder Tee auf dem Steg?",
+        "Abstimmen"
+      ],
+      [
+        "Die Berge sind schon violett. Nur in den Fenstern hält sich das Gold noch ein bisschen länger.",
+        "Blaue Stunde am Bootshaus.",
+        "Zur Auszeit"
+      ]
+    ]
+  }
+}

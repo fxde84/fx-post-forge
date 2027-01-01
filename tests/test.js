@@ -146,11 +146,11 @@
   check(duplicate,'Doppelte Namen blockiert')
   await changeTopic('topicRename','Ausflüge')
   paintTopics('Freie Landschaften')
-  const first=data[0].id,savedSets=JSON.stringify(data[0].sets)
+  const first=data[0].id,firstSubject=data[0].subject,savedSets=JSON.stringify(data[0].sets)
   id('members').querySelector('input').click()
   id('moveTo').value='Ausflüge';updateMove()
   await id('moveItems').onclick()
-  check(data[0].cat==='Ausflüge'&&data[0].subject==='Freie Landschaften'&&JSON.stringify(data[0].sets)===savedSets,'Einzelnes Motiv und Textbindung')
+  check(data[0].cat==='Ausflüge'&&data[0].subject===firstSubject&&firstSubject===data[0].title&&JSON.stringify(data[0].sets)===savedSets,'Einzelnes Motiv und Textbindung')
   let protectedTopic=false
   try{await rpc('topicRemove',{title:'Ausflüge'})}catch{protectedTopic=true}
   check(protectedTopic,'Belegte Themen geschützt')

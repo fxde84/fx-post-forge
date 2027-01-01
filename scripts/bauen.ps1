@@ -49,11 +49,13 @@ if(!$Test){
  Set-Content -LiteralPath "$target/Anleitung.txt" -Value ($manual -join "`r`n`r`n") -Encoding utf8
  Write-ForgePackage $target "$build/FXPostForge-Leer-Windows-x64.zip"
 }
-New-Item -ItemType Directory -Path "$build/Testordner" | Out-Null
-& "$PSScriptRoot/../tests/fixtures.ps1" -Build (Resolve-Path -LiteralPath $build).Path
+foreach($file in 'morgen-im-tal.png','abend-am-see.png','Texte.json'){
+ Copy-Item -LiteralPath "assets/examples/$file" -Destination "$build/Beispiele"
+}
 Write-ForgePackage "$build/Beispiele" "$target/Beispielpaket.zip"
 if($Test){
- New-Item -ItemType Directory -Path "$target/Fehler" | Out-Null
+ New-Item -ItemType Directory -Path "$target/Fehler","$build/Testordner" | Out-Null
+ & "$PSScriptRoot/../tests/fixtures.ps1" -Build (Resolve-Path -LiteralPath $build).Path
  '{"fehlt.png":{"posts":[["P","K","S"]]}}' | Set-Content -Encoding utf8 -LiteralPath "$target/Fehler/Texte.json"
  Copy-Item -LiteralPath "$build/Testordner" -Destination $target -Recurse
  Write-ForgePackage "$build/Fixtures" "$target/Test.zip"

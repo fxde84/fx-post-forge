@@ -42,7 +42,7 @@ The browser test requires playwright-core and installed Chrome. Set `$env:FORGE_
 
 - **src/windows** hosts WinForms and the WebView2 bridge in App.cs. Bibliothek.cs handles images and metadata. Studio.cs stores drafts, templates and export history.
 - **src/ui** holds navigation, gallery, dialogs and editor. werkzeuge.js defines output sizes. position.js keys transformations by height. Review this before adding sizes of equal height.
-- **scripts/build.cjs** combines local sources and embeds fonts. **scripts/theme.cjs** generates Retro elements. **tests/fixtures.ps1** builds sample images and metadata inside each build.
+- **scripts/build.cjs** combines local sources and embeds fonts. **scripts/theme.cjs** generates Retro elements. **assets/examples** contains the two illustrations and their copy. **tests/fixtures.ps1** generates extra images for test builds.
 - **assets** contains branding, twelve palettes and three fonts with licenses. **local** and **work** stay outside Git.
 
 The optional `-LocalRetro` switch on bauen.ps1 and test-app.ps1 supports local comparisons. It requires local/retro/Retro.otf, one -03.png and -04.png pair per palette name, and Struktur-1350.webp, Struktur-1440.webp and Struktur-1920.webp in the same folder. A clean checkout intentionally excludes these private files. Online builds reject this switch. Compare typography before exporting old layouts.

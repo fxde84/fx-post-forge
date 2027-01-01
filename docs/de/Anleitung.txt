@@ -7,7 +7,8 @@ FXPostForge.exe per Doppelklick starten. Die drei DLLs und den
 Ordner Lizenzen zusammen mit der EXE aufbewahren. Keine Installation der
 App, kein Login und keine Verbindung zu Twitch erforderlich.
 
-WECHSEL VON FX POST FORGE 1.7 ODER DEM SOCIAL-MEDIA-KATALOG 1.0 BIS 1.6
+WECHSEL VON 1.0 BIS 1.7 ODER EINER LOKALEN 1.8 OHNE UPDATEQUELLE
+Auch eine lokale 1.8.0.0 ohne Updatequelle braucht einmalig diesen Schritt.
 Beide Programme schließen. Den bisherigen Ordner und ggf. die externe
 Bibliothek sichern. Aus der leeren ZIP die Programmdateien einschließlich
 DLLs, Lizenzen und Anleitung in den bisherigen Programmordner kopieren.
@@ -45,7 +46,9 @@ VERSION UND UPDATES
 Fenstern kannst du auch direkt auf die Versionsnummer klicken. Dort findest du
 den Versionsverlauf, die manuelle Suche und die abschaltbare Startprüfung.
 Updatepruefung.txt neben der EXE merkt die Einstellung für diese Kopie.
-Lokale Ausgaben ohne Updatequelle zeigen das an und verbinden sich nicht.
+Beide offiziellen Downloads prüfen standardmäßig beim Start auf GitHub
+unter fxde84/fx-post-forge. Die Prüfung lässt sich abschalten.
+Eigene lokale Builds ohne Updatequelle verbinden sich nicht.
 Bei eingerichteter Quelle prüft die App beim Start im Hintergrund die
 stabile Version auf GitHub. Dabei erhält GitHub Verbindungsdaten wie die
 IP-Adresse. Motive, Profil und Texte werden nicht übertragen. Ohne Internet
@@ -57,9 +60,11 @@ Bestätigung lädt die App das Paket herunter. Sie prüft die signierten
 Versionsangaben und die Prüfsumme, ersetzt nur die Programmdateien und
 startet neu. Beispielpaket, Speicherort und Katalogdaten bleiben erhalten.
 Währenddessen den Datenträger angeschlossen lassen.
-Bei einem Fehler beim Dateitausch versucht der Updater, die vorherige
-Fassung wiederherzustellen. Die Sicherung eines erfolgreichen Updates
-liegt in FX-Update-… unter Vorher. Für eine manuelle Rückkehr die App
+Bei Fehlern beim Dateitausch oder einem Fehlstart vor der Startbestätigung
+versucht der Updater, die vorherige Fassung wiederherzustellen.
+Fehlt die Bestätigung nach 60 Sekunden, prüfe die laufende App und
+schließe sie vor einer manuellen Wiederherstellung. Die Sicherung liegt
+in FX-Update-… unter Vorher. Für eine manuelle Rückkehr die App
 schließen und die Dateien aus Vorher in den Programmordner zurückkopieren.
 Die Sicherung enthält keine Bibliotheksdaten. Diese separat sichern.
 

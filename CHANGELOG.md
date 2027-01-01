@@ -1,10 +1,11 @@
 # Change log · Versionsverlauf
 
-## Unreleased · In Arbeit
+## [1.8.0.0](https://github.com/fxde84/fx-post-forge/releases/tag/v1.8.0.0) · 2027-01-01
 
-- The Windows repository builds independently. Generated samples, a standard Retro theme, offline test inputs and bilingual documentation replace external project dependencies.
-- Das Windows-Projekt lässt sich unabhängig bauen. Generierte Beispiele, ein eigener Retro-Stil, lokale Testdaten und zweisprachige Dokumentation ersetzen externe Projektabhängigkeiten.
-- The version remains 1.8.0.0 for development. No new release was published. · Der Entwicklungsstand bleibt bei 1.8.0.0. Es wurde keine neue Version veröffentlicht.
+- First public Windows x64 release. Choose an empty library or two illustrated landscapes, each with three text variants. Both packages include the English and German guides.
+- GitHub update checks use signed metadata. On restart, the helper waits for the editor interface to initialize and detects delayed startup failures. Existing offline copies require one manual upgrade.
+- Erste öffentliche Windows-Version für x64. Wähle eine leere Bibliothek oder zwei Landschaftsillustrationen mit jeweils drei Textvarianten. Beide Pakete enthalten die deutsche und englische Anleitung.
+- Die Updateprüfung über GitHub verwendet signierte Versionsangaben. Beim Neustart wartet der Helfer auf die Bereitschaft der Oberfläche und erkennt auch verzögerte Startfehler. Bisherige Offline-Ausgaben müssen einmal manuell aktualisiert werden.
 
 ## Windows
 

@@ -21,7 +21,10 @@ const retro=legacy?inline('local/retro/Retro.otf','font/otf'):inline('assets/fon
 let css=read('galerie.css').replace('FONTHERE',retro)+'\n'+read('editor.css')+'\n'+read('app.css')+'\n'+read('studio.css')+'\n'+read('gestaltung.css')+'\n'+read('updates.css')+'\n'+read('navigation.css')
 for(const family of ['Shrikhand','DelaGothicOne','LilitaOne'])css+='@font-face{font-family:'+family+';src:url('+inline('assets/fonts/'+family+'.ttf','font/ttf')+')}'
 let html='<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src \'none\'; script-src \'unsafe-inline\'; style-src \'unsafe-inline\'; img-src \'self\' data: blob:; connect-src blob:; font-src data:; base-uri \'none\'; form-action \'none\'"><title>FX Post Forge</title><style>'+css+'</style><body data-color="indigo">'+read('app.html')+read('updates.html')+read('liste.html')+read('editor.html')+read('studio.html')+read('gestaltung.html')
-const startup=process.argv.includes('--test')?read('../../tests/test.js'):'initApp()'
+const startup=process.argv.includes('--test')?read('../../tests/test.js'):`initApp().then(
+ ()=>window.chrome.webview.postMessage({action:'startupReady'}),
+ error=>{window.chrome.webview.postMessage({action:'startupFailed'});throw error}
+)`
 const code='const record='+JSON.stringify({kit:{styles,grain,scenes:{}},items:[],channel:{url:''}})+';\n'+['app','updates','galerie','plakat','stile','position','werkzeuge','editor','studio','gestaltung','navigation'].map(n=>read(n+'.js')).join('\n')+'\n;'+startup
 new Function(code)
 html+='<script>'+code+'</script></body></html>'

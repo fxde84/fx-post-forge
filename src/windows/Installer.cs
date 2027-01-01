@@ -39,8 +39,25 @@ static class Installer {
   if(missing.Count>0||FileVersionInfo.GetVersionInfo(Path.Combine(target,Forge.Exe)).FileVersion!=version)
    throw new InvalidDataException("Unvollständiges Update oder falsche Programmversion.");
  }
- static Process Start(string home){
-  return Process.Start(new ProcessStartInfo(Path.Combine(home,Forge.Exe),Forge.RestartArgument){UseShellExecute=false,WorkingDirectory=home});
+ static bool StartAndWait(string home){
+  string name=@"Local\FXPostForge-Ready-"+Guid.NewGuid().ToString("N");
+  using(var ready=new EventWaitHandle(false,EventResetMode.ManualReset,name)){
+   var info=new ProcessStartInfo(Path.Combine(home,Forge.Exe),Forge.RestartArgument){UseShellExecute=false,WorkingDirectory=home};
+   info.EnvironmentVariables[Forge.ReadyVariable]=name;
+   using(var child=Process.Start(info)){
+    if(child==null)throw new IOException("Neustart fehlgeschlagen.");
+    var elapsed=Stopwatch.StartNew();
+    while(!ready.WaitOne(100)){
+     if(child.HasExited){
+      if(child.ExitCode!=0)throw new IOException("Neustart fehlgeschlagen.");
+      return ready.WaitOne(0);
+     }
+     // Never replace files underneath a running, possibly slow WebView2.
+     if(elapsed.ElapsedMilliseconds>=Forge.RestartTimeoutMs)return false;
+    }
+    return true;
+   }
+  }
  }
  internal static void Apply(string home,string stage,UpdateSource source,Action<string> launch){
   var r=source.Verify(File.ReadAllBytes(Path.Combine(stage,"fx-update.json")));
@@ -89,11 +106,12 @@ static class Installer {
    try{using(var parent=Process.GetProcessById(Int32.Parse(args[0]))){
     if(!parent.WaitForExit(60000))throw new IOException("Die App konnte nicht geschlossen werden.");
    }}catch(ArgumentException){}
-   Apply(dir.Parent.FullName,stage,UpdateSource.Embedded(),home=>{
-    using(var child=Start(home)){
-     if(child.WaitForExit(Forge.RestartWindowMs)&&child.ExitCode!=0)throw new IOException("Neustart fehlgeschlagen.");
-    }
-   });
+   bool confirmed=false;
+   Apply(dir.Parent.FullName,stage,UpdateSource.Embedded(),home=>{confirmed=StartAndWait(home);});
+   if(!confirmed)throw new IOException("Die App hat den Start nicht bestätigt. Bitte vor einer manuellen Wiederherstellung schließen.");
+#if PROCESS_TEST
+   File.WriteAllText(Path.Combine(stage,"StartOK.txt"),"OK");
+#endif
    try{File.Delete(Path.Combine(stage,"update.zip"));}catch(IOException){}catch(UnauthorizedAccessException){}
   }catch(Exception e){
 #if PROCESS_TEST

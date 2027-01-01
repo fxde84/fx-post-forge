@@ -25,7 +25,9 @@ try{
 if($LASTEXITCODE){throw 'Testhelfer'}
 & $compiler @common $config "/resource:$root/Helfer.exe,installer" "/out:$root/FXPostForge.exe" "$root\Alt.cs" "$PSScriptRoot\..\src\windows\UpdatePackage.cs" "$PSScriptRoot\..\src\windows\Updates.cs" "$PSScriptRoot\..\src\windows\Bibliothek.cs" "$PSScriptRoot\..\src\windows\Studio.cs" "$PSScriptRoot\..\tests\UpdateProcessTest.cs"
 if($LASTEXITCODE){throw 'Testausgang'}
-$failure=(New-Item -ItemType Directory -Path "$root/Fehlstart").FullName
+foreach($scenario in 'Fehlstart','Verzoegert'){
+$failure=(New-Item -ItemType Directory -Path "$root/$scenario").FullName
+if($scenario -eq 'Verzoegert'){Set-Content -LiteralPath "$failure/Verzoegert.test" -Value '5200'}
 foreach($name in 'FXPostForge.exe','fx-update.json','FXPostForge-Leer-Windows-x64.zip'){
  Copy-Item -LiteralPath "$root/$name" -Destination $failure
 }
@@ -40,10 +42,17 @@ for($i=0;$i -lt 150;$i++){
 }
 if(!$log -or !(Select-String -LiteralPath $log.FullName -SimpleMatch 'Neustart fehlgeschlagen') -or
    (Get-FileHash -LiteralPath "$failure/FXPostForge.exe").Hash -ne $oldHash -or (Test-Path -LiteralPath "$failure/Neustart.txt")){throw 'Rücknahme nach Startfehler'}
-Write-Host 'OK Rücknahme der Programmdateien nach echtem Fehlstart'
+Write-Host "OK Rücknahme der Programmdateien ($scenario)"
+}
 $child=Start-Process -FilePath "$root/FXPostForge.exe" -WorkingDirectory $root -WindowStyle Hidden -PassThru
 if(!$child.WaitForExit(20000) -or $child.ExitCode){throw 'Test-App'}
 for($i=0;$i -lt 100 -and !(Test-Path -LiteralPath "$root/Neustart.txt");$i++){Start-Sleep -Milliseconds 100}
 $actual=Get-Content -LiteralPath "$root/Neustart.txt" -Raw
 if($actual -ne [Diagnostics.FileVersionInfo]::GetVersionInfo("$Build/FXPostForge/FXPostForge.exe").FileVersion){throw 'Neustart'}
-Write-Host "OK Update mit echtem Helferprozess, Sicherung und Programmstart $actual"
+for($i=0;$i -lt 100;$i++){
+ $ok=Get-ChildItem -LiteralPath $root -File -Recurse -Filter StartOK.txt
+ if($ok){break}
+ Start-Sleep -Milliseconds 100
+}
+if(!$ok){throw 'Bestätigung des Neustarts fehlt'}
+Write-Host "OK Update mit echtem Helferprozess, Sicherung und bestätigtem Programmstart $actual"

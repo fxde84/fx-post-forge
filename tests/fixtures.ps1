@@ -6,9 +6,9 @@ $demo="$Build/Beispiele"
 $all="$Build/Fixtures"
 New-Item -ItemType Directory -Path $all | Out-Null
 $names='Morgen im Tal','Abend am See','Küstenpfad','Nordlicht','Hochebene','Horizont','Waldsee','Gipfel','Talblick'
-$rows=[ordered]@{}
-$examples=[ordered]@{}
-for($i=0;$i -lt $names.Count;$i++){
+$rows=Get-Content -LiteralPath "$demo/Texte.json" -Raw | ConvertFrom-Json -AsHashtable
+foreach($file in $rows.Keys){Copy-Item -LiteralPath "$demo/$file" -Destination $all}
+for($i=2;$i -lt $names.Count;$i++){
  $file="sample-$i.png"
  $bitmap=[Drawing.Bitmap]::new(1920,1080)
  $g=[Drawing.Graphics]::FromImage($bitmap)
@@ -29,10 +29,5 @@ for($i=0;$i -lt $names.Count;$i++){
     @("Heute unterwegs · $title","Ein Ausblick · $title",'Ansehen'),
     @("Unter freiem Himmel · $title","Im Freien · $title",'Entdecken')
  )}
- if($i -lt 2){
-  Copy-Item -LiteralPath "$all/$file" -Destination $demo
-  $examples[$file]=$rows[$file]
- }
 }
 $rows | ConvertTo-Json -Depth 6 | Set-Content -LiteralPath "$all/Texte.json" -Encoding utf8
-$examples | ConvertTo-Json -Depth 6 | Set-Content -LiteralPath "$demo/Texte.json" -Encoding utf8

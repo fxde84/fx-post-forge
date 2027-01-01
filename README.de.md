@@ -8,7 +8,11 @@ Mit FX Post Forge gestaltest du auf Windows x64 aus einem Motiv Beiträge für s
 
 ## Windows-App starten
 
-Dieses Repository enthält die Quellen für **1.8.0.0**. Mit der [Bauanleitung für Windows](docs/de/Entwicklung.md) erstellst du beide portablen ZIPs. Das GitHub-Quellarchiv enthält keine startfertige App. Es gibt noch keine fertige Programmversion zum Download und keine aktive Online-Updatequelle.
+**[Mit Beispielbildern herunterladen](https://github.com/fxde84/fx-post-forge/releases/download/v1.8.0.0/FXPostForge-Windows-x64.zip)** · [Ohne Beispielbilder herunterladen](https://github.com/fxde84/fx-post-forge/releases/download/v1.8.0.0/FXPostForge-Leer-Windows-x64.zip) · [Versionshinweise und Prüfsummen](https://github.com/fxde84/fx-post-forge/releases/tag/v1.8.0.0)
+
+Die erste öffentliche Version **1.8.0.0** enthält auf Wunsch die Illustrationen *Morgen im Tal* und *Abend am See*. Für eine vorhandene Bibliothek verwende die leere ZIP und sichere vorher deine Daten. Frühere Offline-Ausgaben brauchen einmalig ein manuelles Upgrade, auch wenn sie bereits die Nummer 1.8.0.0 anzeigen.
+
+Beide Downloads prüfen beim Start auf GitHub, ob eine neue Version vorliegt. Unter **Version und Updates** kannst du das abschalten. Die App prüft die signierten Updateinformationen und fragt vor der Installation nach. Die Windows-EXE selbst ist unsigniert. Die [Bauanleitung](docs/de/Entwicklung.md) beschreibt den lokalen Build ohne Onlinequelle.
 
 ## Dein erstes Plakat
 

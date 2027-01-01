@@ -9,7 +9,11 @@ static class UpdateProcessTest {
    try{
 #if NEW_VERSION
    if(args.Length!=1||args[0]!=Forge.RestartArgument){Environment.ExitCode=3;return;}
-   if(File.Exists(Path.Combine(home,"Startfehler.test"))){Environment.ExitCode=1;return;}
+   if(File.Exists(Path.Combine(home,"Startfehler.test"))){
+    if(File.Exists(Path.Combine(home,"Verzoegert.test")))Thread.Sleep(5200);
+    Environment.ExitCode=1;return;
+   }
+   if(!Forge.HelperWaiting(true)){Environment.ExitCode=4;return;}
    File.WriteAllText(Path.Combine(home,"Neustart.txt"),Forge.Version.ToString());
 #else
    var source=UpdateSource.Embedded();

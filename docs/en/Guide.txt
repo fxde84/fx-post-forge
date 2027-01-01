@@ -14,7 +14,8 @@ of text per image. Keep the sample ZIP compressed next to the executable
 on first launch. You can hide the samples in your profile. Examples imported
 manually are treated like your own images.
 
-When upgrading from versions 1.0 through 1.7, quit both applications and
+Offline copies also need a manual upgrade, even those numbered 1.8.0.0.
+When upgrading from an offline copy or version 1.0 to 1.7, quit the app and
 back up the application folder as well as any external library. Copy only
 the program files from the empty package into the existing folder. Keep
 Katalogdaten, Speicherort.txt, Updatepruefung.txt and Beispielpaket.zip.
@@ -208,13 +209,15 @@ and layered project formats are unsupported.
 8. UPDATES
 
 Open the gear menu and “Version und Updates”. Updatepruefung.txt remembers
-the startup check preference. Standard builds have no online source.
+the startup check preference. Both official downloads check the GitHub
+repository fxde84/fx-post-forge by default. Local builds omit this source.
 A configured build contacts GitHub for version information. GitHub receives
 network information such as the IP address. This request contains no library
 images, profile or copy. You can keep editing offline.
 
 Save all work before approving a package and restart. Keep the drive
 connected. The helper validates the signature and package, backs up
-program files under FX-Update-…/Vorher and attempts recovery on early
-failure. For manual recovery, exit the app and copy those files back
+program files under FX-Update-…/Vorher and attempts recovery if startup
+fails before the interface signals readiness. If no signal arrives within
+60 seconds, check the running app before attempting manual recovery. For manual recovery, exit the app and copy those files back
 including Lizenzen. Back up your library separately.

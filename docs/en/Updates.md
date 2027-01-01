@@ -4,13 +4,17 @@
 
 ## Current status
 
-Default builds have no network source. Publishing the source code does not configure an update feed. The update code handles stable versions. The executable has no Authenticode signature. A manifest signature verifies update metadata only.
+Both official Windows packages check **fxde84/fx-post-forge** for stable updates at startup. Disable this in “Version und Updates” if desired. Local source builds default to offline mode. The executable has no Authenticode signature. The signed manifest authenticates the metadata including the hash of the update ZIP.
+
+SHA-256 of the public update certificate in 1.8.0.0
+
+`F21F9C12E5C560325B3D694CB0444C80A8ABBC5E8C9D7951BEB25095AE2BA953`
 
 Follow the [local test instructions](Development.md) to check both ZIPs, simulated responses, signed packages, a successful process handoff and recovery from an early failure. The simulation uses a temporary certificate and a test version of 1.7.0.0. Keep all simulation packages local.
 
 ## Preparing an approved build
 
-1. Confirm rights to all included files. Test the approved download location and an upgrade on a second PC. Address the restart timing limitation below before a public release.
+1. Confirm rights to all included files. Test both packages in a clean environment. Verify the public downloads and update check after publication.
 2. Maintain the RSA signing key of at least 3072 bits outside the checkout. Back it up separately. Supply only the public DER certificate to the build. Key rotation needs a tested transition signed with the previous key and a new embedded public key.
 3. Set the four-part version in Version.cs and update the change log, guides, UI and tests. The commands below assume an approved owner/repository value, public certificate path, Windows certificate thumbprint and release notes. The scripts build and sign locally.
 
@@ -29,4 +33,4 @@ The manifest contains Base64-encoded UTF-8 data and an RSA-SHA256 signature. Sig
 
 The helper waits for the previous process, checks the package again and replaces only the ten files listed in Installer.cs. Changing the file list requires a compatible intermediate version. It preserves Katalogdaten, Speicherort.txt, Updatepruefung.txt and Beispielpaket.zip.
 
-Program backups remain in FX-Update-…/Vorher. A failed swap, failed launch or early nonzero exit triggers a recovery attempt. Since 1.8 the helper passes --nach-update to request an immediate exit on initialization failure. A failure detected just before 4.5 seconds can fall outside the window if the process exits later. Both reporting and rollback may be missed. For manual recovery close the application and copy the previous files back, including Lizenzen. Back up libraries separately.
+Program backups remain in FX-Update-…/Vorher. The helper starts the app with --nach-update and waits for the interface to signal readiness. A failed swap, failed launch or nonzero exit before confirmation triggers a recovery attempt. If the app does not confirm startup within 60 seconds, the helper reports the problem and leaves a running process untouched. For manual recovery close the application and copy the previous files back, including Lizenzen. Back up libraries separately.

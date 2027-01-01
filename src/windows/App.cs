@@ -35,13 +35,7 @@ class App:Form {
  bool busy=false,checkingClose=false,allowClose=false;
  static bool afterUpdate;
  static bool ShowStartError(){
-  if(!afterUpdate)return true;
-  // Auch das Laden der Laufzeit vor Main gehört zum Start des neuen Prozesses.
-  try{
-   using(var process=System.Diagnostics.Process.GetCurrentProcess()){
-    return (DateTime.UtcNow-process.StartTime.ToUniversalTime()).TotalMilliseconds>=Forge.RestartWindowMs;
-   }
-  }catch{return true;}
+  return !afterUpdate||!Forge.HelperWaiting(false);
  }
  [STAThread] static void Main(string[] args){
   afterUpdate=args.Length==1&&args[0]==Forge.RestartArgument;
@@ -186,6 +180,17 @@ class App:Form {
   try{req=js.Deserialize<Request>(message);}catch{return;}
   if(req==null)return;
   var w=web.CoreWebView2;
+  if(req.action=="startupReady"||req.action=="startupFailed"){
+   if(afterUpdate){
+    if(req.action=="startupReady")Forge.HelperWaiting(true);
+    else{
+     Environment.ExitCode=1;
+     if(ShowStartError())MessageBox.Show("Die Oberfläche konnte nicht geladen werden.",Text);
+     allowClose=true;Close();
+    }
+   }
+   return;
+  }
   // A slow network must never hold the library lock or prevent closing.
   if(req.action=="updateCheck"){
    if(busy){w.PostWebMessageAsJson(js.Serialize(new{req.seq,error="Bitte später erneut prüfen."}));return;}

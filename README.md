@@ -8,7 +8,11 @@ Turn one image into social posts in seven sizes on Windows x64. Keep a separate 
 
 ## Run the Windows app
 
-This repository contains the source for **1.8.0.0**. [Build the app on Windows](docs/en/Development.md) to create the two portable ZIPs. The GitHub source archive contains code only. No prebuilt release or online update feed is available.
+**[Download with examples](https://github.com/fxde84/fx-post-forge/releases/download/v1.8.0.0/FXPostForge-Windows-x64.zip)** · [Download without examples](https://github.com/fxde84/fx-post-forge/releases/download/v1.8.0.0/FXPostForge-Leer-Windows-x64.zip) · [Release notes and checksums](https://github.com/fxde84/fx-post-forge/releases/tag/v1.8.0.0)
+
+The first public release **1.8.0.0** includes an optional pair of illustrated landscapes, *Morgen im Tal* and *Abend am See*. For an existing library choose the empty ZIP. Back up your files first. Earlier offline copies, including those numbered 1.8.0.0, need one manual upgrade to enable update checks.
+
+Both downloads check GitHub for updates at startup. Turn this off under **Version und Updates**. Updates require confirmation and signed metadata. The Windows executable is unsigned. [Build from source](docs/en/Development.md) for a local build with no online feed.
 
 ## Start with one image
 
